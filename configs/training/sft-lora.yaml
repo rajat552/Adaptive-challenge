@@ -1,0 +1,13 @@
+# Planned AutoScientist SFT + LoRA configuration (NOT YET EXECUTED)
+status: planned
+platform: Adaption AutoScientist
+model_id: google/gemma-3-4b-it
+method: SFT
+training_type: lora
+batch_size: max
+max_iterations: 3
+target_win_rate: 0.75
+n_epochs: 2-3
+lora_r: 16-32
+lora_alpha: 2x_lora_r
+note: "autoscientist.create has no estimate=True parameter; run recommend_hyperparams and verify >=350 credit reserve before launching."
