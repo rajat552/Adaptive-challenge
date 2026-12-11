@@ -1,0 +1,6 @@
+# Secondary pip mirror of pyproject.toml (authoritative spec: pyproject.toml)
+# Install core + dev dependencies: pip install -e ".[dev]" or pip install -r requirements.txt
+jsonschema>=4.20.0
+scikit-learn>=1.4.0
+pyyaml>=6.0.1
+pytest>=8.0.0
