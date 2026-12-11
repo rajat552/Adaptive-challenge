@@ -1,0 +1,10 @@
+{
+  "total": 2500,
+  "train": 2125,
+  "test": 375,
+  "sources": {
+    "manual": 99,
+    "synthetic": 2390,
+    "samples": 99
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/soc-triage-lm/schemas/output-json-schema.json",
+  "title": "SOC-Triage-LM Output Contract",
+  "description": "Strict SOAR-ready JSON output schema for Tier-1 SOC alert triage and MITRE ATT&CK Enterprise v20.1 mapping.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "disposition",
+    "severity",
+    "mitre_tactic",
+    "mitre_technique_ids",
+    "evidence_indicators",
+    "recommended_containment",
+    "needs_human_review"
+  ],
+  "properties": {
+    "disposition": {
+      "type": "string",
+      "enum": [
+        "true_positive",
+        "benign_positive",
+        "false_positive",
+        "insufficient_evidence",
+        "out_of_scope"
+      ],
+      "description": "Deterministic triage classification of the alert."
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical",
+        "unknown"
+      ],
+      "description": "Alert severity aligned with source labels or 'unknown' when insufficient_evidence or out_of_scope."
+    },
+    "mitre_tactic": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "Reconnaissance",
+          "Resource Development",
+          "Initial Access",
+          "Execution",
+          "Persistence",
+          "Privilege Escalation",
+          "Stealth",
+          "Defense Impairment",
+          "Credential Access",
+          "Discovery",
+          "Lateral Movement",
+          "Collection",
+          "Command and Control",
+          "Exfiltration",
+          "Impact",
+          "None"
+        ]
+      },
+      "description": "Official MITRE ATT&CK Enterprise v20.1 tactic names resolved from mitre_technique_ids, or ['None'] when no technique applies."
+    },
+    "mitre_technique_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^T[0-9]{4}(\\.[0-9]{3})?$"
+      },
+      "description": "Valid, non-deprecated, non-revoked MITRE ATT&CK Enterprise v20.1 technique or sub-technique IDs; empty [] for benign_positive, false_positive, insufficient_evidence, or out_of_scope."
+    },
+    "evidence_indicators": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Exact verbatim substrings (IPs, hosts, users, processes, commands, URIs, or rule strings) present in the input alert."
+    },
+    "recommended_containment": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Concise Tier-1 defensive containment action, missing-telemetry request, or out-of-scope refusal."
+    },
+    "needs_human_review": {
+      "type": "boolean",
+      "description": "True for critical/high true_positive or insufficient_evidence; false for clear benign_positive, false_positive, or out_of_scope."
+    }
+  }
+}
