@@ -1,2 +1,37 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private evaluation data & raw model predictions (never publish)
+data/processed/eval_250.jsonl
+data/processed/eval_250_hashes.json
+data/processed/eval_249_blind.jsonl
+experiments/eval_249_blind_manifest.json
+experiments/**/raw-predictions.jsonl
+experiments/**/evaluation-manifest.json
+experiments/raw-*.jsonl
+
+# Local transfer bundles & temporary notebook outputs
+colab_transfer/
+.ipynb_checkpoints/
+notebooks/*_outputs/
+*.tmp
+
+# Model checkpoints & large artifacts
+checkpoints/
+adapters/
+*.safetensors
+*.bin
+*.pt
+*.tgz
