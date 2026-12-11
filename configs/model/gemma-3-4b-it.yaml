@@ -1,0 +1,15 @@
+model_id: google/gemma-3-4b-it
+authoritative_baseline_revision: 093f9f388b31de276ce2de164bdc2081324b9767
+parameters: 4B
+adaption_table: SFT / Alignment (Text)
+supported_methods:
+  - SFT
+  - DPO
+supported_training_types:
+  - lora
+  - full
+sft_context_length: 131072
+min_effective_rows_sft: 1000
+max_batch_size_sft: 8
+gradient_accumulation_steps: 1
+max_lora_r: 64
