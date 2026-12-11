@@ -1,0 +1,29 @@
+[project]
+name = "soc-triage-lm"
+version = "0.1.0"
+description = "Autonomous Tier-1 SOC Alert Triage & MITRE ATT&CK Enterprise v20.1 Mapper"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "jsonschema>=4.20.0",
+    "scikit-learn>=1.4.0",
+    "pyyaml>=6.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+gpu = [
+    "torch==2.14.1+cu130",
+    "transformers==5.24.1",
+    "bitsandbytes==0.50.2",
+    "accelerate>=1.0.0",
+    "peft>=0.13.0",
+    "huggingface_hub>=0.26.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "scripts"]
