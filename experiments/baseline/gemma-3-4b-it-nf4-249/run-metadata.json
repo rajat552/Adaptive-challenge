@@ -1,0 +1,52 @@
+{
+  "experiment_id": "gemma-3-4b-it-nf4-249",
+  "status": "completed",
+  "run_timestamp": "unknown",
+  "model_id": "google/gemma-3-4b-it",
+  "model_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "dataset": {
+    "filename": "data/processed/eval_249_blind.jsonl",
+    "sha256": "caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab",
+    "evaluation_record_count": 249,
+    "composition": {
+      "original_test_records": 199,
+      "edge_case_records": 50
+    },
+    "excluded_records": [
+      {
+        "eval_id": "ALT-23DCCC6A",
+        "reason": "Development-exposed record excluded from primary blind benchmark."
+      }
+    ],
+    "local_file_status": "PENDING_IMPORT_FROM_COLAB"
+  },
+  "system_prompt_sha256": "dd95578608aedb2f134a502af1d47baa3495f376deb62bfc89c66637d57220c2",
+  "inference_settings": {
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 512
+  },
+  "quantization": "NF4 4-bit",
+  "compute_precision": "FP32",
+  "hardware": "NVIDIA Tesla T4",
+  "software_stack": {
+    "pytorch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "bitsandbytes": "0.50.2"
+  },
+  "taxonomy_version": "MITRE ATT&CK Enterprise v20.1",
+  "evaluation_script": {
+    "authoritative_blind_script": "scripts/evaluate_blind.py (PENDING_IMPORT_FROM_COLAB)",
+    "local_harness": "scripts/evaluate.py"
+  },
+  "output_artifacts": {
+    "readme": "experiments/baseline/gemma-3-4b-it-nf4-249/README.md",
+    "run_metadata": "experiments/baseline/gemma-3-4b-it-nf4-249/run-metadata.json",
+    "system_prompt": "experiments/baseline/gemma-3-4b-it-nf4-249/system-prompt.md (PENDING_IMPORT_FROM_COLAB)",
+    "evaluation_manifest": "experiments/baseline/gemma-3-4b-it-nf4-249/evaluation-manifest.json (PENDING_IMPORT_FROM_COLAB)",
+    "baseline_report": "experiments/baseline/gemma-3-4b-it-nf4-249/baseline-results.md",
+    "evaluation_results": "experiments/baseline/gemma-3-4b-it-nf4-249/evaluation-results.json",
+    "raw_predictions": "experiments/baseline/gemma-3-4b-it-nf4-249/raw-predictions.jsonl (PENDING_IMPORT_FROM_COLAB)",
+    "inference_failures": "experiments/baseline/gemma-3-4b-it-nf4-249/inference-failures.json (PENDING_IMPORT_FROM_COLAB)"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "experiment_id": "gemma-3-4b-it-nf4-249",
+  "status": "completed",
+  "model_id": "google/gemma-3-4b-it",
+  "model_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "gpu_type": "NVIDIA Tesla T4",
+  "quantization": "NF4 4-bit",
+  "compute_dtype": "FP32",
+  "pytorch_version": "2.14.1+cu130",
+  "transformers_version": "5.24.1",
+  "bitsandbytes_version": "0.50.2",
+  "inference_settings": {
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 512
+  },
+  "system_prompt_sha256": "dd95578608aedb2f134a502af1d47baa3495f376deb62bfc89c66637d57220c2",
+  "eval_file": "data/processed/eval_249_blind.jsonl",
+  "eval_file_sha256": "caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab",
+  "excluded_records": ["ALT-23DCCC6A"],
+  "taxonomy_version": "MITRE ATT&CK Enterprise v20.1",
+  "metrics": {
+    "json_parseable_rate": 1.0,
+    "strict_json_validity_rate": 0.9799,
+    "disposition_macro_f1": 0.2359,
+    "severity_weighted_f1": 0.0981,
+    "mitre_technique_micro_f1": 0.1026,
+    "hallucinated_technique_id_rate": 0.1461,
+    "evidence_grounding_rate": 1.0
+  },
+  "counts": {
+    "predictions_generated": 249,
+    "inference_failures": 0,
+    "original_test_records": 199,
+    "edge_case_records": 50,
+    "strict_valid_responses": 244,
+    "schema_invalid_responses": 5,
+    "mitre_true_positives": 18,
+    "mitre_false_positives": 71,
+    "mitre_false_negatives": 244,
+    "total_predicted_ids": 89,
+    "hallucinated_ids": 13
+  }
+}
