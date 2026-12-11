@@ -1,0 +1,12 @@
+eval_dataset_authoritative: data/processed/eval_249_blind.jsonl
+eval_dataset_original_250: data/processed/eval_250.jsonl
+schema_path: research/output-json-schema.json
+stix_path: data/taxonomy/enterprise-attack-20.1.json
+metrics:
+  - json_parseable_rate
+  - strict_json_validity_rate
+  - disposition_macro_f1
+  - severity_weighted_f1
+  - mitre_technique_micro_f1
+  - hallucinated_technique_id_rate
+  - evidence_grounding_rate
