@@ -1,0 +1,12 @@
+source_dataset: alirezaaminzadeh/soc-alert-attack-dataset
+source_license: Apache-2.0
+mitre_taxonomy_version: MITRE ATT&CK Enterprise v20.1
+mitre_stix_path: data/taxonomy/enterprise-attack-20.1.json
+output_schema_path: research/output-json-schema.json
+raw_dir: data/raw/soc-alert-attack-dataset
+processed_dir: data/processed
+locked_eval_250_path: data/processed/eval_250.jsonl
+locked_eval_250_hashes_path: data/processed/eval_250_hashes.json
+locked_eval_249_blind_path: data/processed/eval_249_blind.jsonl
+excluded_dev_exposed_id: ALT-23DCCC6A
+non_overlapping_train_templates_path: data/processed/train_non_overlapping_templates.jsonl
