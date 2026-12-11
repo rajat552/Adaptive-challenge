@@ -153,8 +153,8 @@ Before every Invent, Adaptive Data, expansion, translation/localization or train
 
 | Item | Value to fill in |
 |---|---|
-| Current Adaption credits | `________` |
-| Organization plan | `________` |
+| Current Adaption credits | `1,250` (1 credit = \$1; \$0 billing-period spend; credits do not expire) |
+| Organization plan | `Free` (no payment method added; verified Dec 11, 2026) |
 | HF account / repository owner | `________` |
 | Kaggle account / model owner | `________` |
 | API key configured? | `Yes / No / App-only` |
