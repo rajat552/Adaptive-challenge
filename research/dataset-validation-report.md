@@ -2,7 +2,7 @@
 
 **Validation Date:** December 11, 2026  
 **Dataset Source:** `https://huggingface.co/datasets/alirezaaminzadeh/soc-alert-attack-dataset` (Apache-2.0)  
-**Validation Scripts:** [validate_dataset.py](file:///c:/Users/LENOVO/OneDrive/Desktop/Adaptive%20challenge/scripts/validate_dataset.py), [validate_mitre_ids.py](file:///c:/Users/LENOVO/OneDrive/Desktop/Adaptive%20challenge/scripts/validate_mitre_ids.py)  
+**Validation Scripts:** [validate_dataset.py](../scripts/validate_dataset.py), [validate_mitre_ids.py](../scripts/validate_mitre_ids.py)  
 **Pinned Taxonomy:** MITRE ATT&CK® Enterprise **v20.1** (`enterprise-attack-20.1.json`)
 
 ---

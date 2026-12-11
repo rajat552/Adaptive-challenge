@@ -169,11 +169,12 @@
 ## 4. Credits & Unverified Items
 
 ### 4.1 Verified Credit & Pre-Flight Mechanics (VERIFIED)
+- **Verified Project Account (Dec 11, 2026):** Plan: **Free** | Available credits: **1,250** (1 credit = \$1) | Current billing period spend: **\$0** | Credits do **not** expire | No payment method added.
 - Credits do **not** expire; unused credits remain on the organization balance and new monthly credits stack on top.
 - Pre-flight cost estimation (`estimate=True`) is supported **only** on Adaptive Data endpoints (`datasets.adapt`, `datasets.invent`, `datasets.augment`), alongside `datasets.get_preprocessing_credits(dataset_id)` for Forge document extraction.
 - **`autoscientist.create` has NO `estimate=True` parameter (VERIFIED).** `autoscientist.recommend_hyperparams` returns derived hyperparameters without launching a run, but does **not** return a credit/cost estimate.
 
 ### 4.2 Unverified Items (UNVERIFIED)
 - **Multimodal Models with Text-Only SFT Datasets:** `Qwen/Qwen3.5-4B` and `Qwen/Qwen3.5-9B` are listed **only** under `SFT / Alignment (multimodal)`. Adaption docs do **not** state whether a text-only dataset (without an `image` column) is accepted by AutoScientist on those models, and `train-from-your-checkpoint/` notes that `Qwen3.5` warm-start requires full VLM weights rather than a text-only export/load.
-- **Exact Credit Rate Card:** Static credit rates (credits per invented/adapted row, per Forge page, or per AutoScientist training hour) are **not published** in public documentation. Exact costs for Adaptive Data must be checked via `estimate=True` / in-app quote, and AutoScientist runs require verifying actual account credit balance before launch.
+- **Exact Credit Rate Card:** Static credit rates for Adaptive Data (`datasets.adapt`, `datasets.augment`), Forge pages, and AutoScientist training hours are **not published** in public documentation. **Live UI Update (Dec 11, 2026):** In-app **Invent a Dataset** (`/app/invent/.../summary`, Text `instruction_dataset`) displays exact pre-launch quotes (`50 rows = 5 credits`, `1,000 rows = 100 credits`, `2,000 rows = 200 credits`, `2,350 rows = 235 credits`, `5,000 rows = 500 credits`). Adapt, Expand, and AutoScientist UI pages do not display a cost preview without an imported/adapted dataset and remain **UNVERIFIED** until `estimate=True` / pre-launch checks are run.
 - **HackCulture FAQ Accordion Details:** The FAQ accordion bodies on `hackculture.io/hackathons/adaptive-intelligence-challenge` could not be expanded due to a script-execution timeout; core rules, schedule, prizes, and judging criteria were verified directly from the main page text.

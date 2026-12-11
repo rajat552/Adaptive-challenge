@@ -1,7 +1,12 @@
 # Execution Roadmap — Dec 11 to Dec 17, 2026
 
 **Hard Deadline:** **December 17, 2026, 11:59 PM** (HackCulture — no edits allowed after submission).  
-**Updated:** December 11, 2026 (Post-Validation Correction)
+**Updated:** December 11, 2026 (Verified Account Balance Recorded)
+
+### Verified Adaption Account & Budget Guardrail
+- **Plan:** Free (no payment method added)
+- **Available Credits:** **1,250** (1 credit = \$1; current billing period spend: \$0; credits do not expire)
+- **Mandatory Reserve:** **≥ 350 credits** (maximum planned spend without explicit user approval: **900 credits**)
 
 ---
 

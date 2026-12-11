@@ -2,8 +2,8 @@
 
 **Selected Project:** `SOC-Triage-LM` (Autonomous Tier-1 SOC Alert Triage & MITRE ATT&CK Mapper)  
 **Updated:** December 11, 2026 (Post-Validation Correction)  
-**Machine-Readable Schema:** [output-json-schema.json](file:///c:/Users/LENOVO/OneDrive/Desktop/Adaptive%20challenge/research/output-json-schema.json)  
-**Validation Report:** [dataset-validation-report.md](file:///c:/Users/LENOVO/OneDrive/Desktop/Adaptive%20challenge/research/dataset-validation-report.md)
+**Machine-Readable Schema:** [output-json-schema.json](output-json-schema.json)  
+**Validation Report:** [dataset-validation-report.md](dataset-validation-report.md)
 
 ---
 
@@ -23,7 +23,7 @@
 Map actual source fields (`log_source`, `timestamp`, `src_ip`, `dst_ip`, `src_port`, `dst_port`, `protocol`, `hostname`, `user`, `process`, `command_line`, `client_ip`, `request_uri`, `text`, `raw_event`) into a deterministic, human- and model-readable alert block. Only include non-null fields.
 
 ### 2.2 Target Field Mapping & Annotation Requirements
-Every target JSON object must validate against [output-json-schema.json](file:///c:/Users/LENOVO/OneDrive/Desktop/Adaptive%20challenge/research/output-json-schema.json):
+Every target JSON object must validate against [output-json-schema.json](output-json-schema.json):
 
 | Target Field | Source Field / Derivation | Additional Annotation Needed? |
 |---|---|---|
