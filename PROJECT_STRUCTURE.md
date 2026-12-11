@@ -1,0 +1,81 @@
+# Project Structure — `SOC-Triage-LM`
+
+```text
+Adaptive challenge/
+├── .env.example
+├── .gitignore
+├── LICENSE
+├── PROJECT_AUDIT.md
+├── PROJECT_STRUCTURE.md
+├── README.md
+├── pyproject.toml
+├── requirements.txt
+├── workflows.md
+├── configs/
+│   ├── dataset/dataset-config.yaml
+│   ├── evaluation/evaluation-config.yaml
+│   ├── inference/baseline-inference.yaml
+│   ├── model/gemma-3-4b-it.yaml
+│   └── training/sft-lora.yaml
+├── data/
+│   ├── README.md
+│   ├── processed/
+│   │   ├── eval_250.jsonl                    (gitignored)
+│   │   ├── eval_250_hashes.json              (gitignored)
+│   │   └── train_non_overlapping_templates.jsonl
+│   ├── raw/soc-alert-attack-dataset/
+│   └── taxonomy/enterprise-attack-20.1.json
+├── docs/
+│   ├── architecture.md
+│   ├── data-documentation.md
+│   ├── evaluation-protocol.md
+│   ├── methodology.md
+│   ├── model-documentation.md
+│   ├── problem-statement.md
+│   ├── reproducibility.md
+│   └── security-and-privacy.md
+├── experiments/
+│   ├── README.md
+│   ├── baseline-results.md                   (superseded pointer)
+│   ├── dataset-audit.md                      (superseded pointer)
+│   ├── evaluation-results.json               (superseded pointer)
+│   ├── adapted-model/README.md               (planned)
+│   ├── baseline/gemma-3-4b-it-nf4-249/
+│   │   ├── README.md
+│   │   ├── baseline-results.md
+│   │   ├── evaluation-results.json
+│   │   └── run-metadata.json
+│   ├── comparison/README.md                  (planned)
+│   ├── phase-0-dataset-audit/
+│   │   ├── README.md
+│   │   └── dataset-audit.md
+│   ├── phase-0.1-baseline-readiness/
+│   │   └── baseline-readiness.md
+│   ├── pilot/invent-50/README.md             (planned)
+│   └── training/README.md                    (planned)
+├── notebooks/
+│   └── baseline-evaluation.ipynb
+├── research/
+│   ├── credit-budget-report.md
+│   ├── dataset-research.md
+│   ├── dataset-validation-report.md
+│   ├── execution-roadmap.md
+│   ├── idea-comparison.md
+│   ├── model-selection.md
+│   ├── official-documentation.md
+│   ├── output-json-schema.json
+│   └── sources.md
+├── scripts/
+│   ├── evaluate.py
+│   ├── prepare_dataset.py
+│   ├── validate_dataset.py
+│   └── validate_mitre_ids.py
+└── tests/
+    ├── test_dataset_integrity.py
+    ├── test_evaluation.py
+    ├── test_evidence_grounding.py
+    ├── test_mitre_validation.py
+    └── test_output_schema.py
+```
+
+*Note: Active Python modules live in `scripts/` (no empty `src/` placeholder directory was created). Colab Phase 1 artifacts (`data/processed/eval_249_blind.jsonl`, `experiments/eval_249_blind_manifest.json`, `experiments/baseline/gemma-3-4b-it-nf4-249/raw-predictions.jsonl`, `system-prompt.md`, `evaluation-manifest.json`, `inference-failures.json`, `scripts/evaluate_blind.py`) are marked `PENDING_IMPORT_FROM_COLAB`.*
