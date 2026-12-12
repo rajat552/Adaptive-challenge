@@ -1,0 +1,65 @@
+{
+  "experiment": "gemma-3-4b-it-nf4-249",
+  "artifact_count": 8,
+  "model_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "evaluation_sha256": "caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab",
+  "system_prompt_sha256": "dd95578608aedb2f134a502af1d47baa3495f376deb62bfc89c66637d57220c2",
+  "files": [
+    {
+      "source": "data/processed/eval_249_blind.jsonl",
+      "destination": "data/processed/eval_249_blind.jsonl",
+      "size_bytes": 231209,
+      "sha256": "caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab",
+      "classification": "PRIVATE"
+    },
+    {
+      "source": "experiments/eval_249_blind_manifest.json",
+      "destination": "experiments/eval_249_blind_manifest.json",
+      "size_bytes": 387,
+      "sha256": "3d75e777cb8aa7e8d8129f6f2673b0fff09d31071835403ebcda3d9137977515",
+      "classification": "PRIVATE"
+    },
+    {
+      "source": "experiments/raw-baseline-249-predictions.jsonl",
+      "destination": "experiments/baseline/gemma-3-4b-it-nf4-249/raw-predictions.jsonl",
+      "size_bytes": 111382,
+      "sha256": "2fd80639d9b44c1a3b98739784bb595edcdcbe0cfb2888711df533ceae80732a",
+      "classification": "PRIVATE"
+    },
+    {
+      "source": "experiments/baseline-inference-metadata.json",
+      "destination": "experiments/baseline/gemma-3-4b-it-nf4-249/run-metadata.json",
+      "size_bytes": 531,
+      "sha256": "f6e52f093ddec513c56a8d34c553fb293262aac9b7b9f9203b920adfbf446370",
+      "classification": "PROJECT_ARTIFACT"
+    },
+    {
+      "source": "experiments/baseline-249-inference-failures.json",
+      "destination": "experiments/baseline/gemma-3-4b-it-nf4-249/inference-failures.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "classification": "PROJECT_ARTIFACT"
+    },
+    {
+      "source": "experiments/baseline-249-evaluation-results.json",
+      "destination": "experiments/baseline/gemma-3-4b-it-nf4-249/evaluation-results.json",
+      "size_bytes": 5856,
+      "sha256": "759433f2b73b00de7c4ff345cee69d5a0c6db54cb6ade55fdf6164b8e6701e16",
+      "classification": "PROJECT_ARTIFACT"
+    },
+    {
+      "source": "experiments/system-prompt.md",
+      "destination": "experiments/baseline/gemma-3-4b-it-nf4-249/system-prompt.md",
+      "size_bytes": 2417,
+      "sha256": "dd95578608aedb2f134a502af1d47baa3495f376deb62bfc89c66637d57220c2",
+      "classification": "PROJECT_ARTIFACT"
+    },
+    {
+      "source": "scripts/evaluate_blind.py",
+      "destination": "scripts/evaluate_blind.py",
+      "size_bytes": 10831,
+      "sha256": "1228c2306c0ab52ad362608fe27e3986284d4be18b32a197f87e15d8c49925f4",
+      "classification": "PROJECT_ARTIFACT"
+    }
+  ]
+}
