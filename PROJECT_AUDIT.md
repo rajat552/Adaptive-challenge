@@ -46,11 +46,12 @@
 
 1. **Missing Top-Level Engineering Files:** No `README.md`, `LICENSE`, `requirements.txt`, `pyproject.toml`, `.env.example`, `configs/`, `docs/`, `src/`, or `tests/`.
 2. **`.gitignore` Too Minimal:** Currently only ignores `__pycache__/` and `*.pyc`. It does **not** protect `data/processed/eval_*`, `experiments/**/raw-predictions.jsonl`, `.env`, `colab_transfer/`, or model checkpoints.
-3. **Colab Artifacts Not Yet Imported Locally (`PENDING_IMPORT_FROM_COLAB`):**
-   - `data/processed/eval_249_blind.jsonl` (`SHA-256: caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab`)
-   - `experiments/eval_249_blind_manifest.json`
-   - `experiments/baseline/gemma-3-4b-it-nf4-249/raw-predictions.jsonl`
-   - `scripts/evaluate_blind.py`
+3. **Phase 1 Colab Artifacts Imported & Verified (`soc_triage_phase1_import.zip`):**
+   - `data/processed/eval_249_blind.jsonl` (`SHA-256: caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab`, Private/gitignored)
+   - `experiments/eval_249_blind_manifest.json` (`SHA-256: 3d75e777...`, Private/gitignored)
+   - `experiments/baseline/gemma-3-4b-it-nf4-249/raw-predictions.jsonl` (`SHA-256: 2fd80639...`, Private/gitignored)
+   - `experiments/baseline/gemma-3-4b-it-nf4-249/{run-metadata.json,inference-failures.json,evaluation-results.json,system-prompt.md,import-manifest.json}` (Public-safe, verified)
+   - `scripts/evaluate_blind.py` (`SHA-256: 1228c230...`, Public-safe, verified)
 4. **Experiment Organization:** `experiments/` currently has flat Phase 0 / 0.1 placeholder files instead of a structured experiment registry (`experiments/README.md`, `phase-0-dataset-audit/`, `phase-0.1-baseline-readiness/`, `baseline/gemma-3-4b-it-nf4-249/`, `pilot/invent-50/`, `training/`, `adapted-model/`, `comparison/`).
 5. **No Automated Test Suite:** Schema validation, MITRE ATT&CK v20.1 active/deprecated/revoked checks, evidence grounding, dataset integrity, and evaluation metric edge cases have no `pytest`/`unittest` suite.
 
