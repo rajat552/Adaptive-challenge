@@ -10,7 +10,7 @@ This directory is the authoritative record of experimental progress, dataset aud
 |---|---|---|---|---|---|
 | **Phase 0** (`phase-0-dataset-audit`) | Raw corpus audit, MITRE v20.1 STIX validation, 250-row eval lock | `alirezaaminzadeh/soc-alert-attack-dataset` → `eval_250.jsonl` | — | **Completed** | [dataset-audit.md](phase-0-dataset-audit/dataset-audit.md) |
 | **Phase 0.1** (`phase-0.1-baseline-readiness`) | Colab GPU notebook, eval harness, SHA-256 transfer bundle | `eval_250.jsonl` | `google/gemma-3-4b-it` | **Completed** | [baseline-readiness.md](phase-0.1-baseline-readiness/baseline-readiness.md) |
-| **Phase 1** (`gemma-3-4b-it-nf4-249`) | Authoritative unmodified base-model blind benchmark (NF4 4-bit, FP32 compute, Tesla T4) | `eval_249_blind.jsonl` (`199` test + `50` edge; `ALT-23DCCC6A` excluded) | `google/gemma-3-4b-it` (`093f9f38...`) | **Completed** (Colab artifacts `PENDING_IMPORT_FROM_COLAB`) | [baseline-results.md](baseline/gemma-3-4b-it-nf4-249/baseline-results.md) |
+| **Phase 1** (`gemma-3-4b-it-nf4-249`) | Authoritative unmodified base-model blind benchmark (NF4 4-bit, FP32 compute, Tesla T4) | `eval_249_blind.jsonl` (`199` test + `50` edge; `ALT-23DCCC6A` excluded) | `google/gemma-3-4b-it` (`093f9f38...`) | **Completed & Verified Locally** | [baseline-results.md](baseline/gemma-3-4b-it-nf4-249/baseline-results.md) |
 | **Phase 2** (`invent-50`) | Adaption `datasets.invent` 50-row pilot (`5` credits) | `pilot-dataset.jsonl` | — | **Planned (Not Started)** | [pilot/invent-50/README.md](pilot/invent-50/README.md) |
 | **Phase 3** (`main-dataset`) | Main Invent (2,000–2,350 rows) + Adapt/Blueprint + Visualize | — | — | **Planned (Not Started)** | — |
 | **Phase 4** (`autoscientist-sft-lora`) | AutoScientist SFT + LoRA training | Final v2 dataset | `google/gemma-3-4b-it` | **Planned (Not Started)** | [training/README.md](training/README.md) |
@@ -33,15 +33,19 @@ This directory is the authoritative record of experimental progress, dataset aud
 
 ---
 
-## 3. Artifact Availability & `PENDING_IMPORT_FROM_COLAB` Warnings
+## 3. Artifact Availability & Privacy Classification
 
-The following Phase 1 artifacts were generated in Google Colab (`PyTorch 2.14.1+cu130`, `Transformers 5.24.1`, `BitsAndBytes 0.50.2`, NVIDIA Tesla T4) and are **`PENDING_IMPORT_FROM_COLAB`**:
-- `data/processed/eval_249_blind.jsonl` (`SHA-256: caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab`, Private/gitignored)
-- `experiments/eval_249_blind_manifest.json` (Private/gitignored)
-- `experiments/baseline/gemma-3-4b-it-nf4-249/raw-predictions.jsonl` (Private/gitignored)
-- `experiments/baseline/gemma-3-4b-it-nf4-249/system-prompt.md` (`SHA-256: dd95578608aedb2f134a502af1d47baa3495f376deb62bfc89c66637d57220c2`)
-- `experiments/baseline/gemma-3-4b-it-nf4-249/evaluation-manifest.json` (Private/gitignored)
-- `experiments/baseline/gemma-3-4b-it-nf4-249/inference-failures.json` (Public-safe)
-- `scripts/evaluate_blind.py` (Public-safe)
+All 8 Phase 1 Colab artifacts from `soc_triage_phase1_import.zip` (`PyTorch 2.14.1+cu130`, `Transformers 5.24.1`, `BitsAndBytes 0.50.2`, NVIDIA Tesla T4) have been **imported and SHA-256 verified** locally (manifest archived at [`experiments/baseline/gemma-3-4b-it-nf4-249/import-manifest.json`](baseline/gemma-3-4b-it-nf4-249/import-manifest.json)):
 
-See [`experiments/baseline/gemma-3-4b-it-nf4-249/README.md`](baseline/gemma-3-4b-it-nf4-249/README.md) for the complete Colab Artifact Import Checklist. Root-level [`baseline-results.md`](baseline-results.md), [`dataset-audit.md`](dataset-audit.md), and [`evaluation-results.json`](evaluation-results.json) are explicitly marked as **superseded pointers** to the phase-specific directories.
+- **Private Artifacts (Gitignored — Never Commit or Publish):**
+  - `data/processed/eval_249_blind.jsonl` (`SHA-256: caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab`)
+  - `experiments/eval_249_blind_manifest.json` (`SHA-256: 3d75e777cb8aa7e8d8129f6f2673b0fff09d31071835403ebcda3d9137977515`)
+  - `experiments/baseline/gemma-3-4b-it-nf4-249/raw-predictions.jsonl` (`SHA-256: 2fd80639d9b44c1a3b98739784bb595edcdcbe0cfb2888711df533ceae80732a`)
+- **Public-Safe Artifacts (Verified Locally):**
+  - `experiments/baseline/gemma-3-4b-it-nf4-249/run-metadata.json` (`f6e52f09...`)
+  - `experiments/baseline/gemma-3-4b-it-nf4-249/system-prompt.md` (`dd955786...`)
+  - `experiments/baseline/gemma-3-4b-it-nf4-249/evaluation-results.json` (`759433f2...`)
+  - `experiments/baseline/gemma-3-4b-it-nf4-249/inference-failures.json` (`4f53cda1...`)
+  - `scripts/evaluate_blind.py` (`1228c230...`)
+
+Root-level [`baseline-results.md`](baseline-results.md), [`dataset-audit.md`](dataset-audit.md), and [`evaluation-results.json`](evaluation-results.json) remain explicitly marked as **superseded pointers** to the phase-specific directories.
