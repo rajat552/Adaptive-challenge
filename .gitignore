@@ -24,6 +24,7 @@ experiments/raw-*.jsonl
 
 # Local transfer bundles & temporary notebook outputs
 colab_transfer/
+soc_triage_phase1_import.zip
 .ipynb_checkpoints/
 notebooks/*_outputs/
 *.tmp
