@@ -20,6 +20,7 @@ Adaptive challenge/
 ├── data/
 │   ├── README.md
 │   ├── processed/
+│   │   ├── eval_249_blind.jsonl              (gitignored, imported & verified)
 │   │   ├── eval_250.jsonl                    (gitignored)
 │   │   ├── eval_250_hashes.json              (gitignored)
 │   │   └── train_non_overlapping_templates.jsonl
@@ -40,11 +41,16 @@ Adaptive challenge/
 │   ├── dataset-audit.md                      (superseded pointer)
 │   ├── evaluation-results.json               (superseded pointer)
 │   ├── adapted-model/README.md               (planned)
+│   ├── eval_249_blind_manifest.json          (gitignored, imported & verified)
 │   ├── baseline/gemma-3-4b-it-nf4-249/
 │   │   ├── README.md
 │   │   ├── baseline-results.md
 │   │   ├── evaluation-results.json
-│   │   └── run-metadata.json
+│   │   ├── import-manifest.json
+│   │   ├── inference-failures.json
+│   │   ├── raw-predictions.jsonl             (gitignored, imported & verified)
+│   │   ├── run-metadata.json
+│   │   └── system-prompt.md
 │   ├── comparison/README.md                  (planned)
 │   ├── phase-0-dataset-audit/
 │   │   ├── README.md
@@ -67,6 +73,7 @@ Adaptive challenge/
 │   └── sources.md
 ├── scripts/
 │   ├── evaluate.py
+│   ├── evaluate_blind.py
 │   ├── prepare_dataset.py
 │   ├── validate_dataset.py
 │   └── validate_mitre_ids.py
@@ -78,4 +85,4 @@ Adaptive challenge/
     └── test_output_schema.py
 ```
 
-*Note: Active Python modules live in `scripts/` (no empty `src/` placeholder directory was created). Colab Phase 1 artifacts (`data/processed/eval_249_blind.jsonl`, `experiments/eval_249_blind_manifest.json`, `experiments/baseline/gemma-3-4b-it-nf4-249/raw-predictions.jsonl`, `system-prompt.md`, `evaluation-manifest.json`, `inference-failures.json`, `scripts/evaluate_blind.py`) are marked `PENDING_IMPORT_FROM_COLAB`.*
+*Note: Active Python modules live in `scripts/` (no empty `src/` placeholder directory was created). All 8 Phase 1 Colab artifacts from `soc_triage_phase1_import.zip` have been imported and SHA-256 verified.*
