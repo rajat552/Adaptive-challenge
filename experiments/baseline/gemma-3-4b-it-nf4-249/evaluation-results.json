@@ -1,44 +1,143 @@
 {
-  "experiment_id": "gemma-3-4b-it-nf4-249",
   "status": "completed",
+  "evaluation_timestamp": "2026-12-11T18:24:21.555570+00:00",
   "model_id": "google/gemma-3-4b-it",
   "model_revision": "093f9f388b31de276ce2de164bdc2081324b9767",
-  "gpu_type": "NVIDIA Tesla T4",
-  "quantization": "NF4 4-bit",
-  "compute_dtype": "FP32",
-  "pytorch_version": "2.14.1+cu130",
-  "transformers_version": "5.24.1",
-  "bitsandbytes_version": "0.50.2",
+  "gpu_type": "Tesla T4",
+  "precision": "4-bit NF4 weights; FP32 compute",
   "inference_settings": {
-    "temperature": 0,
+    "temperature": 0.0,
     "do_sample": false,
     "max_new_tokens": 512
   },
-  "system_prompt_sha256": "dd95578608aedb2f134a502af1d47baa3495f376deb62bfc89c66637d57220c2",
-  "eval_file": "data/processed/eval_249_blind.jsonl",
-  "eval_file_sha256": "caa5efaa87943e369b52512fa8fb07d914c5a65d34240df65cff32adc7683aab",
-  "excluded_records": ["ALT-23DCCC6A"],
   "taxonomy_version": "MITRE ATT&CK Enterprise v20.1",
-  "metrics": {
-    "json_parseable_rate": 1.0,
+  "metric_definitions": {
+    "strict_json_validity_rate": "Fraction of records whose raw output parses as a single JSON object (no markdown fences) and passes research/output-json-schema.json.",
+    "disposition_macro_f1": "Unweighted macro-F1 across the 5 valid disposition classes; invalid/unparseable outputs are penalized as __invalid__.",
+    "severity_weighted_f1": "Support-weighted F1 across the 5 valid severity classes; invalid/unparseable outputs are penalized as __invalid__.",
+    "mitre_technique_micro_f1": "Multi-label micro-F1 over predicted vs gold mitre_technique_ids across all records.",
+    "hallucinated_technique_id_rate": "Fraction of predicted MITRE technique IDs that are missing, deprecated, or revoked in MITRE ATT&CK Enterprise v20.1.",
+    "evidence_grounding_rate": "Fraction of predicted evidence_indicators strings that appear verbatim in the input alert prompt."
+  },
+  "failed_or_skipped_records": {
+    "missing_or_empty_count": 0,
+    "missing_or_empty_ids": []
+  },
+  "evaluation_scope": {
+    "total_records": 249,
+    "original_test_records": 199,
+    "edge_case_records": 50,
+    "excluded_development_record": "ALT-23DCCC6A"
+  },
+  "overall_n249": {
+    "n_rows": 249,
     "strict_json_validity_rate": 0.9799,
+    "json_parseable_rate": 1.0,
     "disposition_macro_f1": 0.2359,
     "severity_weighted_f1": 0.0981,
     "mitre_technique_micro_f1": 0.1026,
     "hallucinated_technique_id_rate": 0.1461,
-    "evidence_grounding_rate": 1.0
+    "rows_with_hallucinated_id_rate": 0.0522,
+    "evidence_grounding_rate": 1.0,
+    "rows_all_evidence_grounded_rate": 0.9679,
+    "counts": {
+      "strict_valid": 244,
+      "mitre_tp": 18,
+      "mitre_fp": 71,
+      "mitre_fn": 244,
+      "total_predicted_ids": 89,
+      "hallucinated_ids": 13,
+      "total_predicted_evidence": 623,
+      "grounded_evidence": 623
+    },
+    "sample_parse_errors": [
+      {
+        "eval_id": "MAN-1B50277B",
+        "error": "schema_error: [] should be non-empty"
+      },
+      {
+        "eval_id": "MAN-C8D10AEA",
+        "error": "schema_error: [] should be non-empty"
+      },
+      {
+        "eval_id": "MAN-E4FEAC05",
+        "error": "schema_error: [] should be non-empty"
+      },
+      {
+        "eval_id": "SYN-00506",
+        "error": "schema_error: 'privilege_escalation' is not one of ['Reconnaissance', 'Resource Development', 'Initial Access', 'Execution', 'Persistence', 'Privilege Escalation', 'Stealth', 'Defense Impairment', 'Credential Access', 'Discovery', 'Lateral Movement', 'Collection', 'Command and Control', 'Exfiltration', 'Impact', 'None']"
+      },
+      {
+        "eval_id": "SYN-00575",
+        "error": "schema_error: 'privilege_escalation' is not one of ['Reconnaissance', 'Resource Development', 'Initial Access', 'Execution', 'Persistence', 'Privilege Escalation', 'Stealth', 'Defense Impairment', 'Credential Access', 'Discovery', 'Lateral Movement', 'Collection', 'Command and Control', 'Exfiltration', 'Impact', 'None']"
+      }
+    ]
   },
-  "counts": {
-    "predictions_generated": 249,
-    "inference_failures": 0,
-    "original_test_records": 199,
-    "edge_case_records": 50,
-    "strict_valid_responses": 244,
-    "schema_invalid_responses": 5,
-    "mitre_true_positives": 18,
-    "mitre_false_positives": 71,
-    "mitre_false_negatives": 244,
-    "total_predicted_ids": 89,
-    "hallucinated_ids": 13
+  "original_test_n199": {
+    "n_rows": 199,
+    "strict_json_validity_rate": 0.9749,
+    "json_parseable_rate": 1.0,
+    "disposition_macro_f1": 0.0938,
+    "severity_weighted_f1": 0.0582,
+    "mitre_technique_micro_f1": 0.1078,
+    "hallucinated_technique_id_rate": 0.1098,
+    "rows_with_hallucinated_id_rate": 0.0452,
+    "evidence_grounding_rate": 1.0,
+    "rows_all_evidence_grounded_rate": 1.0,
+    "counts": {
+      "strict_valid": 194,
+      "mitre_tp": 18,
+      "mitre_fp": 64,
+      "mitre_fn": 234,
+      "total_predicted_ids": 82,
+      "hallucinated_ids": 9,
+      "total_predicted_evidence": 486,
+      "grounded_evidence": 486
+    },
+    "sample_parse_errors": [
+      {
+        "eval_id": "MAN-1B50277B",
+        "error": "schema_error: [] should be non-empty"
+      },
+      {
+        "eval_id": "MAN-C8D10AEA",
+        "error": "schema_error: [] should be non-empty"
+      },
+      {
+        "eval_id": "MAN-E4FEAC05",
+        "error": "schema_error: [] should be non-empty"
+      },
+      {
+        "eval_id": "SYN-00506",
+        "error": "schema_error: 'privilege_escalation' is not one of ['Reconnaissance', 'Resource Development', 'Initial Access', 'Execution', 'Persistence', 'Privilege Escalation', 'Stealth', 'Defense Impairment', 'Credential Access', 'Discovery', 'Lateral Movement', 'Collection', 'Command and Control', 'Exfiltration', 'Impact', 'None']"
+      },
+      {
+        "eval_id": "SYN-00575",
+        "error": "schema_error: 'privilege_escalation' is not one of ['Reconnaissance', 'Resource Development', 'Initial Access', 'Execution', 'Persistence', 'Privilege Escalation', 'Stealth', 'Defense Impairment', 'Credential Access', 'Discovery', 'Lateral Movement', 'Collection', 'Command and Control', 'Exfiltration', 'Impact', 'None']"
+      }
+    ]
+  },
+  "edge_cases_n50": {
+    "n_rows": 50,
+    "strict_json_validity_rate": 1.0,
+    "json_parseable_rate": 1.0,
+    "disposition_macro_f1": 0.4511,
+    "severity_weighted_f1": 0.3361,
+    "mitre_technique_micro_f1": 0.0,
+    "hallucinated_technique_id_rate": 0.5714,
+    "rows_with_hallucinated_id_rate": 0.08,
+    "evidence_grounding_rate": 1.0,
+    "rows_all_evidence_grounded_rate": 0.84,
+    "counts": {
+      "strict_valid": 50,
+      "mitre_tp": 0,
+      "mitre_fp": 7,
+      "mitre_fn": 10,
+      "total_predicted_ids": 7,
+      "hallucinated_ids": 4,
+      "total_predicted_evidence": 137,
+      "grounded_evidence": 137
+    },
+    "sample_parse_errors": []
   }
 }
