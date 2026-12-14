@@ -1,0 +1,93 @@
+{
+  "taxonomy_version": "MITRE ATT&CK Enterprise v20.1",
+  "stix_bundle_path": "data/taxonomy/enterprise-attack-20.1.json",
+  "historical_migrations": {
+    "T1562.001": {
+      "historical_name": "Disable or Modify Tools",
+      "stix_id": "attack-pattern--ac08589e-ee59-4935-8667-d845e38fe579",
+      "revoked": true,
+      "x_mitre_deprecated": false,
+      "historical_tactics": ["Stealth"],
+      "replacement": {
+        "attack_id": "T1685",
+        "name": "Disable or Modify Tools",
+        "stix_id": "attack-pattern--bbde9781-60aa-4b8a-a911-895b0c1b3872",
+        "tactics": ["Defense Impairment"],
+        "relationship_id": "relationship--30d508e7-2562-40aa-8ca2-9534dc411e22",
+        "relationship_type": "revoked-by"
+      }
+    },
+    "T1070.001": {
+      "historical_name": "Clear Windows Event Logs",
+      "stix_id": "attack-pattern--6495ae23-3ab4-43c5-a94f-5638a2c31fd2",
+      "revoked": true,
+      "x_mitre_deprecated": false,
+      "historical_tactics": ["Stealth"],
+      "replacement": {
+        "attack_id": "T1685.005",
+        "name": "Clear Windows Event Logs",
+        "stix_id": "attack-pattern--75b9a4d2-d4e2-4ca1-9aab-1badd9e05fd0",
+        "tactics": ["Defense Impairment"],
+        "relationship_id": "relationship--d0622b0a-96bd-4472-9c3c-c7992495dbe8",
+        "relationship_type": "revoked-by"
+      }
+    },
+    "T1070.002": {
+      "historical_name": "Clear Linux or Mac System Logs",
+      "stix_id": "attack-pattern--2bce5b30-7014-4a5d-ade7-12913fe6ac36",
+      "revoked": true,
+      "x_mitre_deprecated": false,
+      "historical_tactics": ["Stealth"],
+      "replacement": {
+        "attack_id": "T1685.006",
+        "name": "Clear Linux or Mac System Logs",
+        "stix_id": "attack-pattern--5e29d64d-2b14-4f92-875e-4c9c498e213c",
+        "tactics": ["Defense Impairment"],
+        "relationship_id": "relationship--4e73d184-d361-4411-ba5b-4d637ea21caa",
+        "relationship_type": "revoked-by"
+      }
+    }
+  },
+  "active_techniques_distinction": {
+    "T1685.001": {
+      "name": "Disable or Modify Windows Event Log",
+      "stix_id": "attack-pattern--1411e6b8-80a6-4465-9909-54eaa9c67ce0",
+      "revoked": false,
+      "x_mitre_deprecated": false,
+      "tactics": ["Defense Impairment"],
+      "parent_technique": "T1685 (Disable or Modify Tools)"
+    },
+    "T1685.004": {
+      "name": "Disable or Modify Linux Audit System Log",
+      "stix_id": "attack-pattern--23d69d00-80c4-42ff-9dac-dbd0459dad75",
+      "revoked": false,
+      "x_mitre_deprecated": false,
+      "tactics": ["Defense Impairment"],
+      "parent_technique": "T1685 (Disable or Modify Tools)"
+    },
+    "T1685.005": {
+      "name": "Clear Windows Event Logs",
+      "stix_id": "attack-pattern--75b9a4d2-d4e2-4ca1-9aab-1badd9e05fd0",
+      "revoked": false,
+      "x_mitre_deprecated": false,
+      "tactics": ["Defense Impairment"],
+      "parent_technique": "T1685 (Disable or Modify Tools)"
+    },
+    "T1685.006": {
+      "name": "Clear Linux or Mac System Logs",
+      "stix_id": "attack-pattern--5e29d64d-2b14-4f92-875e-4c9c498e213c",
+      "revoked": false,
+      "x_mitre_deprecated": false,
+      "tactics": ["Defense Impairment"],
+      "parent_technique": "T1685 (Disable or Modify Tools)"
+    },
+    "T1686.003": {
+      "name": "Windows Host Firewall",
+      "stix_id": "attack-pattern--291ede6c-1473-454c-b614-5ac5ea63c987",
+      "revoked": false,
+      "x_mitre_deprecated": false,
+      "tactics": ["Defense Impairment"],
+      "parent_technique": "T1686 (Disable or Modify System Firewall)"
+    }
+  }
+}
