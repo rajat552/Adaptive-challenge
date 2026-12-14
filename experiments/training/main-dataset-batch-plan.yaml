@@ -1,0 +1,117 @@
+phase: phase-3-main-dataset
+status: preparation_only_generation_not_started
+target_model: google/gemma-3-4b-it
+min_effective_sft_rows: 1000
+observed_pilot_yield: 0.62  # 31 accepted / 50 raw
+planned_total_requested_rows: 2200
+conservative_projected_clean_rows: 1364  # 2200 * 0.62
+budget:
+  current_verified_balance: 1245
+  mandatory_reserve: 350
+  max_spendable_envelope: 895
+  historical_invent_rate_note: "Historical 0.1 credits/row quote (2000=200, 2350=235); NOT current verified quotes. Run estimate=True on every batch and sum before launching."
+  estimated_total_historical: 220
+  autoscientist_cost_status: UNVERIFIED
+
+batches:
+  - batch_id: phase3-tp-core-v1
+    name: soc-triage-lm-p3-tp-core-v1
+    idempotency_key: soc-triage-lm-p3-tp-core-v1-20261214
+    prompt_file: experiments/training/prompts/batch-a-true-positive-core.md
+    requested_rows: 800
+    intended_disposition: true_positive
+    log_sources: [sigma, zeek, suricata, waf, linux, windows, wazuh]
+    target_tactics: [Initial Access, Execution, Persistence, Privilege Escalation, Credential Access, Lateral Movement, Command and Control]
+    estimate_first: true
+    historical_estimate_credits: 80
+    validation_criteria:
+      - strict_json_schema_pass
+      - active_v20_1_ids_only
+      - exact_tactic_technique_match
+      - verbatim_evidence_grounding
+      - zero_eval_leakage
+
+  - batch_id: phase3-tp-underrep-v1
+    name: soc-triage-lm-p3-tp-underrep-v1
+    idempotency_key: soc-triage-lm-p3-tp-underrep-v1-20261214
+    prompt_file: experiments/training/prompts/batch-b-true-positive-underrep.md
+    requested_rows: 400
+    intended_disposition: true_positive
+    log_sources: [sigma, zeek, suricata, waf, linux, windows, wazuh]
+    target_tactics: [Defense Impairment, Impact, Resource Development, Stealth, Reconnaissance, Discovery, Collection, Exfiltration]
+    estimate_first: true
+    historical_estimate_credits: 40
+    validation_criteria:
+      - strict_json_schema_pass
+      - no_legacy_defense_evasion
+      - exact_tactic_technique_match
+      - verbatim_evidence_grounding
+      - zero_eval_leakage
+
+  - batch_id: phase3-bp-v1
+    name: soc-triage-lm-p3-bp-v1
+    idempotency_key: soc-triage-lm-p3-bp-v1-20261214
+    prompt_file: experiments/training/prompts/batch-c-benign-positive.md
+    requested_rows: 300
+    intended_disposition: benign_positive
+    log_sources: [sigma, zeek, suricata, waf, linux, windows, wazuh]
+    target_tactics: [None]
+    estimate_first: true
+    historical_estimate_credits: 30
+    validation_criteria:
+      - disposition_equals_benign_positive
+      - severity_equals_low
+      - mitre_technique_ids_empty_and_tactic_None
+      - needs_human_review_false
+      - zero_eval_leakage
+
+  - batch_id: phase3-fp-v1
+    name: soc-triage-lm-p3-fp-v1
+    idempotency_key: soc-triage-lm-p3-fp-v1-20261214
+    prompt_file: experiments/training/prompts/batch-d-false-positive.md
+    requested_rows: 350
+    intended_disposition: false_positive
+    log_sources: [sigma, zeek, suricata, waf, linux, windows, wazuh]
+    target_tactics: [None]
+    estimate_first: true
+    historical_estimate_credits: 35
+    validation_criteria:
+      - disposition_equals_false_positive
+      - severity_equals_low
+      - mitre_technique_ids_empty_and_tactic_None
+      - needs_human_review_false
+      - zero_eval_leakage
+
+  - batch_id: phase3-ie-v1
+    name: soc-triage-lm-p3-ie-v1
+    idempotency_key: soc-triage-lm-p3-ie-v1-20261214
+    prompt_file: experiments/training/prompts/batch-e-insufficient-evidence.md
+    requested_rows: 200
+    intended_disposition: insufficient_evidence
+    log_sources: [sigma, zeek, suricata, waf, linux, windows, wazuh]
+    target_tactics: [None]
+    estimate_first: true
+    historical_estimate_credits: 20
+    validation_criteria:
+      - disposition_equals_insufficient_evidence
+      - severity_equals_unknown
+      - mitre_technique_ids_empty_and_tactic_None
+      - needs_human_review_true
+      - zero_eval_leakage
+
+  - batch_id: phase3-oos-v1
+    name: soc-triage-lm-p3-oos-v1
+    idempotency_key: soc-triage-lm-p3-oos-v1-20261214
+    prompt_file: experiments/training/prompts/batch-f-out-of-scope.md
+    requested_rows: 150
+    intended_disposition: out_of_scope
+    log_sources: []
+    target_tactics: [None]
+    estimate_first: true
+    historical_estimate_credits: 15
+    validation_criteria:
+      - disposition_equals_out_of_scope
+      - severity_equals_unknown
+      - mitre_technique_ids_empty_and_tactic_None
+      - needs_human_review_false
+      - zero_eval_leakage
