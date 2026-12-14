@@ -57,8 +57,35 @@ Adaptive challenge/
 │   │   └── dataset-audit.md
 │   ├── phase-0.1-baseline-readiness/
 │   │   └── baseline-readiness.md
-│   ├── pilot/invent-50/README.md             (planned)
-│   └── training/README.md                    (planned)
+│   ├── pilot/invent-50/
+│   │   ├── README.md
+│   │   ├── accepted-pilot-dataset.jsonl
+│   │   ├── class-distribution.json
+│   │   ├── generation-metadata.json
+│   │   ├── generation-prompt-v2.md
+│   │   ├── generation-prompt.md
+│   │   ├── mitre-validation-report.json
+│   │   ├── overlap-report.json
+│   │   ├── phase-2-remediation-report.md
+│   │   ├── pilot-dataset.jsonl
+│   │   ├── pilot-results.md
+│   │   ├── pilot-specification.yaml
+│   │   ├── quarantined-invalid-rows.jsonl
+│   │   ├── quarantined-rows.jsonl
+│   │   ├── record-manifest.json
+│   │   ├── validation-report.json
+│   │   └── validation-report.md
+│   └── training/
+│       ├── README.md
+│       ├── main-dataset-batch-plan.yaml
+│       ├── main-dataset-generation-strategy.md
+│       └── prompts/
+│           ├── batch-a-true-positive-core.md
+│           ├── batch-b-true-positive-underrep.md
+│           ├── batch-c-benign-positive.md
+│           ├── batch-d-false-positive.md
+│           ├── batch-e-insufficient-evidence.md
+│           └── batch-f-out-of-scope.md
 ├── notebooks/
 │   └── baseline-evaluation.ipynb
 ├── research/
