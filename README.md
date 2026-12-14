@@ -91,7 +91,7 @@ See [baseline-results.md](experiments/baseline/gemma-3-4b-it-nf4-249/baseline-re
 - [x] **Phase 0:** Dataset audit, MITRE v20.1 validation, 250-row eval lock
 - [x] **Phase 0.1:** Colab evaluation harness & transfer bundle
 - [x] **Phase 1:** Unmodified `google/gemma-3-4b-it` 249-row blind baseline benchmark
-- [ ] **Phase 2:** Adaption `invent-50` 50-row pilot (`5` credits; pending approval)
+- [x] **Phase 2:** Adaption `invent-50` 50-row pilot (`5` credits — **`CONDITIONAL PASS`**: `31/50` clean, `19` quarantined, `0%` eval leakage)
 - [ ] **Phase 3:** Main dataset generation (2,000–2,350 rows) + Adapt/Blueprint + Visualize
 - [ ] **Phase 4:** AutoScientist SFT + LoRA training (`google/gemma-3-4b-it`)
 - [ ] **Phase 5:** Adapted model evaluation & base-vs-adapted comparison
