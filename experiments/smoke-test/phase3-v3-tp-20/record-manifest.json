@@ -1,0 +1,177 @@
+{
+  "total_records": 20,
+  "accepted_count": 15,
+  "quarantined_count": 5,
+  "records": [
+    {
+      "global_row_index": 0,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 0,
+      "sha256": "162ed275b41aff098ebb1c73744ef77dfc7127dc77d82da3bfe46733cb080fa0",
+      "status": "quarantined",
+      "quarantine_reasons": [
+        "schema_invalid:schema_error: 'Defense Evasion' is not one of ['Reconnaissance', 'Resource Development', 'Initial Access', 'Execution', 'Persistence', 'Privilege Escalation', 'Stealth', 'Defense Impairment', 'Credential Access', 'Discovery', 'Lateral Movement', 'Collection', 'Command and Control', 'Exfiltration', 'Impact', 'None']"
+      ]
+    },
+    {
+      "global_row_index": 1,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 1,
+      "sha256": "8eef64d9669b89471d69d1a911e5a4441da5597c9510ac136d258ca1dc813414",
+      "status": "quarantined",
+      "quarantine_reasons": [
+        "ungrounded_evidence_indicators"
+      ]
+    },
+    {
+      "global_row_index": 2,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 2,
+      "sha256": "74e6edfd30dba3dc90fc7125ad6b5b3d00f6087fc685b26291c9b6680bdfc9f8",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 3,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 3,
+      "sha256": "11d4b0a081720bb5e0aacd317f2eb869310ee741093eb760963dd9f83536c23c",
+      "status": "quarantined",
+      "quarantine_reasons": [
+        "tactic_technique_mismatch"
+      ]
+    },
+    {
+      "global_row_index": 4,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 4,
+      "sha256": "f2cd54d462ba0b6d6183ce7ad2edac1146b27da7679f352fb4378013bdf7b895",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 5,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 5,
+      "sha256": "71f4c80bb784a5df7165c007a275e3782cb84d0cc04c0c5bc33e9527d94cd397",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 6,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 6,
+      "sha256": "f4acf807b81baeb19d5bf4096d5013771856874aefb84a154cd42d8b337d2a1d",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 7,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 7,
+      "sha256": "d853adef0ce840672237172012ed75172e765b4bcc2f21444ab6f82f6645276a",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 8,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 8,
+      "sha256": "fb09915706553789c73eee061663921f87881e03f5b932ee04a94fdf246cd795",
+      "status": "quarantined",
+      "quarantine_reasons": [
+        "tactic_technique_mismatch"
+      ]
+    },
+    {
+      "global_row_index": 9,
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "batch_row_index": 9,
+      "sha256": "e33d03b9d573a42629eb574956ecceaef3d62649ae3e6e748842fe8e039104b9",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 10,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 0,
+      "sha256": "ed564120ea0ba00db6e5b9a2f0a6515d8055385fe741f0c34ed9fa714cd5cd8e",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 11,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 1,
+      "sha256": "1a0baa34bc5d8d2f5d1726ae6bb031b2ff65f1a31ad75ea1a13be834a3fee965",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 12,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 2,
+      "sha256": "c154e8cd159f121acc6d281f5fd2fb5ae1d72785d0516f86ce481ff462cbabd0",
+      "status": "quarantined",
+      "quarantine_reasons": [
+        "tactic_technique_mismatch"
+      ]
+    },
+    {
+      "global_row_index": 13,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 3,
+      "sha256": "77370eb4c548287794864aac5578edec470303bc7fb0408aa12fa70bb0da65cd",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 14,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 4,
+      "sha256": "5b5c641bcb525ee6f52080dae838c9aa6b5a0a64ac66a5f50c6061293bd13468",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 15,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 5,
+      "sha256": "68d912a54a252b0af838c4ad01ed530cf1bb59b52440f5709a092caa5f942f4c",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 16,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 6,
+      "sha256": "99b78bb160562dfdcf7c0da1fb3f0a750a226a522ab425b650d23a7e31bfc985",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 17,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 7,
+      "sha256": "a6a5b95212a0bd2171752c3f5455b6c7c33db321d6a74fb4fc5d29355989130d",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 18,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 8,
+      "sha256": "17775374c6c40fc9fd0845e24d54765ef76e2a285496658811f7241bb552c03e",
+      "status": "accepted",
+      "quarantine_reasons": []
+    },
+    {
+      "global_row_index": 19,
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "batch_row_index": 9,
+      "sha256": "e39320dc225006c1043cccd2ad6283ae4125ae0dc5dd985dafac944329ea5d9b",
+      "status": "accepted",
+      "quarantine_reasons": []
+    }
+  ]
+}
