@@ -1,0 +1,83 @@
+{
+  "preflight_date": "2026-12-14",
+  "status": "DATASET_COST_PREFLIGHT_COMPLETE_TRAINING_COST_UNVERIFIED",
+  "account": {
+    "plan": "Free",
+    "verified_balance_credits": 1245,
+    "verified_via": "https://adaptionlabs.ai/app/plans",
+    "mandatory_reserve_credits": 350,
+    "spendable_envelope_credits": 895
+  },
+  "estimate_source": {
+    "method": "Adaption Web UI Credit Summary (/app/invent/.../summary)",
+    "sdk_note": "ADAPTION_API_KEY not set and adaption Python SDK not installed locally; UI live quotes verified at 0.1 credits/row for Text instruction_dataset.",
+    "credits_spent_during_preflight": 0
+  },
+  "main_batches": [
+    {
+      "batch_id": "phase3-tp-core-v1",
+      "prompt_file": "experiments/training/prompts/batch-a-true-positive-core.md",
+      "prompt_sha256": "1a98ad7cfb2119b4237cd78c34ab3254be452a33a4aa64dfb55b44b0cf7432a8",
+      "requested_rows": 800,
+      "estimated_credits": 80,
+      "intended_disposition": "true_positive"
+    },
+    {
+      "batch_id": "phase3-tp-underrep-v1",
+      "prompt_file": "experiments/training/prompts/batch-b-true-positive-underrep.md",
+      "prompt_sha256": "341e13240b04fd231c6f0d4bf941a1e8175a5a1cc45f48044d56118f2f542215",
+      "requested_rows": 400,
+      "estimated_credits": 40,
+      "intended_disposition": "true_positive"
+    },
+    {
+      "batch_id": "phase3-bp-v1",
+      "prompt_file": "experiments/training/prompts/batch-c-benign-positive.md",
+      "prompt_sha256": "8ef7d95d9ab6998377970bca0ab5aadd49637e2eae92a71f95edac366ec6d5e2",
+      "requested_rows": 300,
+      "estimated_credits": 30,
+      "intended_disposition": "benign_positive"
+    },
+    {
+      "batch_id": "phase3-fp-v1",
+      "prompt_file": "experiments/training/prompts/batch-d-false-positive.md",
+      "prompt_sha256": "824fd96e079251f9a26fffd1ba08901f7ca53cd7bb76278a2e31f0851b13fef3",
+      "requested_rows": 350,
+      "estimated_credits": 35,
+      "intended_disposition": "false_positive"
+    },
+    {
+      "batch_id": "phase3-ie-v1",
+      "prompt_file": "experiments/training/prompts/batch-e-insufficient-evidence.md",
+      "prompt_sha256": "bc6b23922b91053377fce01656a3263247c9bd5310a11aae2948064381f30f30",
+      "requested_rows": 200,
+      "estimated_credits": 20,
+      "intended_disposition": "insufficient_evidence"
+    },
+    {
+      "batch_id": "phase3-oos-v1",
+      "prompt_file": "experiments/training/prompts/batch-f-out-of-scope.md",
+      "prompt_sha256": "4b05d1853daa54f7dd6194c02e6f963f8b47b4534d7354f7d3d09d1ede05a089",
+      "requested_rows": 150,
+      "estimated_credits": 15,
+      "intended_disposition": "out_of_scope"
+    }
+  ],
+  "smoke_test_batches": {
+    "count": 6,
+    "rows_per_batch": 10,
+    "total_rows": 60,
+    "estimated_credits_per_batch": 1,
+    "total_estimated_credits": 6
+  },
+  "totals": {
+    "main_dataset_rows": 2200,
+    "main_dataset_estimated_credits": 220,
+    "smoke_test_rows": 60,
+    "smoke_test_estimated_credits": 6,
+    "combined_dataset_estimated_credits": 226,
+    "remaining_balance_after_datasets": 1019,
+    "headroom_above_350_reserve": 669,
+    "autoscientist_training_credits": "UNVERIFIED"
+  }
+}
