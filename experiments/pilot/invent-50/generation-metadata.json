@@ -1,0 +1,31 @@
+{
+  "dataset_name": "soc_alert_triage_mitre",
+  "dataset_id": "4a431d9c-a716-4445-810e-a2f11676e49d",
+  "status": "Success / ready (100%)",
+  "requested_rows": 50,
+  "actual_row_count": 50,
+  "created_at": "2026-12-12T17:05:30.435Z",
+  "download_timestamp": "2026-12-14T13:36:33.616790+00:00",
+  "modality": "Text",
+  "dataset_type": "instruction_dataset",
+  "inferred_domain": "Technology (100%)",
+  "inferred_subdomain": "Cybersecurity",
+  "languages": {
+    "English": "98%",
+    "French": "2%"
+  },
+  "adaption_quality_score": {
+    "score": 8.3,
+    "grade": "B",
+    "percentile": 19.2,
+    "diversity_score": 0.51
+  },
+  "generation_prompt_sha256": "712a9b00cc451853427fdc425d2ce59bb2b3616f4a31cab4cbf4c5fb2887e8f4",
+  "downloaded_original_filename": "soc_alert_triage_mitre.jsonl",
+  "canonical_raw_path": "experiments/pilot/invent-50/pilot-dataset.jsonl",
+  "file_size_bytes": 50112,
+  "file_sha256": "fbf89fdb5fef6743d6661f561f88cfa2f4575954e8c563f10dd9e7d6a3c59c92",
+  "verified_account_balance_after": 1245,
+  "verified_pilot_credits_spent": 5,
+  "mandatory_reserve": 350
+}
