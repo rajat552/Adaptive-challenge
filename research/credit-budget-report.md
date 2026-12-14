@@ -1,9 +1,9 @@
 # Credit Budget Report — `SOC-Triage-LM`
 
-**Date:** December 11, 2026  
+**Date:** December 14, 2026 (Updated Post-Pilot)  
 **Hackathon Deadline:** December 17, 2026, 11:59 PM  
 **Target Model:** `google/gemma-3-4b-it` (Text-only SFT + LoRA, `batch_size="max"`)  
-**Status:** **PRE-EXECUTION AUDIT ONLY** — No datasets uploaded, no paid jobs launched, no credits spent.
+**Status:** **Phase 2 Pilot Complete (`5` credits spent)** — **1,245 credits remaining** (`895` above the `350`-credit reserve).
 
 ---
 
@@ -15,13 +15,14 @@ Verified directly in the Adaption web app (`/app/plans`, `/app/settings`):
 |---|---|
 | **Account** | Rajat Aggarwal (`rajatnith28@gmail.com`) |
 | **Plan** | **Free** (`$0`, "No card. Pay as you go.") |
-| **Available Credits** | **1,250** |
+| **Initial Verified Credits (Dec 11)** | **1,250** |
+| **Phase 2 Pilot Spend (`4a431d9c...`)** | **5** (`soc_alert_triage_mitre`, 50 rows) |
+| **Current Available Credits (Dec 14)** | **1,245** (verified on `/app/plans`) |
 | **Credit Value** | **1 credit = \$1** |
-| **Current Billing Period Spend** | **\$0** |
 | **Credit Expiration** | **Do not expire** |
 | **Payment Method** | **None added** |
 | **Mandatory Reserve** | **≥ 350 credits** (hard floor unless explicitly approved) |
-| **Max Planned Spend Envelope** | **≤ 900 credits** (`1,250 − 350`) |
+| **Remaining Spendable Envelope** | **≤ 895 credits** (`1,245 − 350`) |
 
 ---
 
