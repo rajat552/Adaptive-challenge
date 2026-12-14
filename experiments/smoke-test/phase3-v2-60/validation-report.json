@@ -1,0 +1,671 @@
+{
+  "provenance": {
+    "source_dataset_id": "phase3-v2-60-merged",
+    "created_at": "2026-12-14",
+    "download_timestamp": "2026-12-14T14:40:46.740104+00:00",
+    "input_path": "experiments\\smoke-test\\phase3-v2-60\\working_merged_60.jsonl",
+    "input_sha256": "3c1319c4cc6d54f531f3099235ce3827bda55b081f24e84124334dbf03b6d719",
+    "taxonomy_version": "MITRE ATT&CK Enterprise v20.1",
+    "schema_path": "research\\output-json-schema.json"
+  },
+  "dataset_integrity": {
+    "total_rows": 60,
+    "unique_prompts": 60,
+    "unique_canonical_prompts": 60,
+    "duplicate_prompts": 0,
+    "duplicate_canonical_prompts": 0,
+    "empty_prompts": 0,
+    "empty_completions": 0,
+    "record_hashes": [
+      {
+        "row_index": 0,
+        "sha256": "19859a742e5d5ee0131d4d6d7b1c321893579b800ecbb3a3d24161b67e33637e"
+      },
+      {
+        "row_index": 1,
+        "sha256": "ccb2b4520f465666c060136f0be78e088a59dbd8d539a10ec6c2dd7c8d2b1ca2"
+      },
+      {
+        "row_index": 2,
+        "sha256": "b993ae00bd05717c55981c5a0360e3fc36e7d1eb61310a33bedc288fd1a97e76"
+      },
+      {
+        "row_index": 3,
+        "sha256": "362fdf5958d5c046bed4ae2f5dc6078c67304b2bacf86aa05db07e0346a715e7"
+      },
+      {
+        "row_index": 4,
+        "sha256": "9a077f54890cbcdd95016023fce4af870fb96a220f176ce9e82acab1d7226441"
+      },
+      {
+        "row_index": 5,
+        "sha256": "0d98cd8edad3e3adb9ce36f16ddd3189f68e77db90d43bcf4c15a4d6079ab4ff"
+      },
+      {
+        "row_index": 6,
+        "sha256": "4648282c3b780a4188f05cce8f284bb3b89a0412d2e6fa5e025630274034dad2"
+      },
+      {
+        "row_index": 7,
+        "sha256": "0cadf0db32a6f699e5208c2e90587489eaba2563fe30e849e207191d3de9793c"
+      },
+      {
+        "row_index": 8,
+        "sha256": "7ad6ddfa472e261e812e519140c4681aa9d5f7a6d1cdfc022eb5ccd369876559"
+      },
+      {
+        "row_index": 9,
+        "sha256": "74086910874b6ae28b82e87d74c22e82314775f80c746f0e2db72f9ffb3395b7"
+      },
+      {
+        "row_index": 10,
+        "sha256": "39cd6f793f8a3a114fffee3ade1848066b0788c69959e51e26c3f6ce010317e7"
+      },
+      {
+        "row_index": 11,
+        "sha256": "b2f30cbbc099840082705028a585bdbb951fb5f7c3617fc6e4a08223bd6d0d7d"
+      },
+      {
+        "row_index": 12,
+        "sha256": "833944bfd4b8f36319373f4847818c7520679f290ecba3379fdc9dbdb331781f"
+      },
+      {
+        "row_index": 13,
+        "sha256": "2f9aa9ddea1f1ce7f11d0684f51fcdd575d097e0e5d5682f6e7ca0be6ff1421e"
+      },
+      {
+        "row_index": 14,
+        "sha256": "6ded881f3ad9a116ada5e8a34134017caa8e3c3f8e1ce8b351359541a17acc34"
+      },
+      {
+        "row_index": 15,
+        "sha256": "e33ac939f630de40f5fa8e069546d0dbcbb430b24a0b5b51d436b01b4bbbb1eb"
+      },
+      {
+        "row_index": 16,
+        "sha256": "0c78c749cdec5b7f1406cf51e98707304fdd9874f499e8bffb1ac35e7ee540ac"
+      },
+      {
+        "row_index": 17,
+        "sha256": "9aa8956cd93a38e6360e46aaaa1573246379a2a71c6c0958ddaf92c541ab2eee"
+      },
+      {
+        "row_index": 18,
+        "sha256": "3dada1da10846a751358be87b6f8ee80c66592a79c478b0649ec1e6ed20cb280"
+      },
+      {
+        "row_index": 19,
+        "sha256": "66a636cb174f96ab69238a023e99a4a864534d52cef6ffa6d2c5080665eef787"
+      },
+      {
+        "row_index": 20,
+        "sha256": "f08bb4f09c708171dbb05e398fa39ce912fe5d421d9076bc18a724549196394e"
+      },
+      {
+        "row_index": 21,
+        "sha256": "f92a32207a1ec08da0675ceadb7dde2ccaa83a521fd19e77c51c82005c0c1ea1"
+      },
+      {
+        "row_index": 22,
+        "sha256": "25f150d933b4727c6b9c8413c974d720983e37680b0b3c45d9ac88e76ab772d2"
+      },
+      {
+        "row_index": 23,
+        "sha256": "b6f10ab96a322dbcc49a1c27d7fc19d891b377e1c2879e1c0e12cfee3ed790da"
+      },
+      {
+        "row_index": 24,
+        "sha256": "2a222b75677d23d03a3bd1823328c216612a65f78e472066a4dee5624c2298bb"
+      },
+      {
+        "row_index": 25,
+        "sha256": "03a7e552bee5e703e0bfe708f6d756f7da2ba97a451c0180b8bb3a96d0724f65"
+      },
+      {
+        "row_index": 26,
+        "sha256": "0160a88cc9866fbe392c6ec8bf15842f8d8ece1b9fcda46af408bb2ac824b7d0"
+      },
+      {
+        "row_index": 27,
+        "sha256": "98e0eaf0dcf573ca321faece2a649ab6a5f5427784640be9643991024a6895ac"
+      },
+      {
+        "row_index": 28,
+        "sha256": "7b7dd5520659575becf4db3a4bca7b37b8c2ed0e3cdc43d576f768fd6df5d472"
+      },
+      {
+        "row_index": 29,
+        "sha256": "ef7ee42dba35a5d3eb8e611a3aeba60bdf4244cf88fd0f3b57e8df95706e21a6"
+      },
+      {
+        "row_index": 30,
+        "sha256": "863f5b606fbe6b583c20f2d01f2c3c3e7e71b8d15f7c6202ad4ac25c2eef0da4"
+      },
+      {
+        "row_index": 31,
+        "sha256": "40dac305d445e22ece3900582898d1cfcbc0e0ffa71db1e3076337812baae440"
+      },
+      {
+        "row_index": 32,
+        "sha256": "e03763e7dab9d1147355f2b58d0144cdf40d8c70de07930779e3d3bbe36e9c37"
+      },
+      {
+        "row_index": 33,
+        "sha256": "6f37accef8bd0326ddfaf81e7b3a5dc1580a0d783478e31ec146c26bc6d0f3eb"
+      },
+      {
+        "row_index": 34,
+        "sha256": "06e7df0aefb0873a8eb4aefa7201f596b82496617adbbf9ed63a0dff73428146"
+      },
+      {
+        "row_index": 35,
+        "sha256": "26663a7d57765b57763908f3db87a731189db762691471dd377840ee55fb71fc"
+      },
+      {
+        "row_index": 36,
+        "sha256": "0ba9e742b6305b58f192a92c1d37e6abcce19ef4107a498eb9dfde36806d8656"
+      },
+      {
+        "row_index": 37,
+        "sha256": "1696c121b89e457e941449f2d789df5e60acc7887198119585709c166d7d56be"
+      },
+      {
+        "row_index": 38,
+        "sha256": "4321b0841e7c968c0f01f1c4d9342ada1da8635556101c726f8e04f842f15eaa"
+      },
+      {
+        "row_index": 39,
+        "sha256": "7ea3c648e4362de19cfb26ee31bcecf0462269c8910427fea14f0ebab7b5d5bf"
+      },
+      {
+        "row_index": 40,
+        "sha256": "d9c8c14ba753b11f896f1025b00f30271da44f98eaa73e1a9f9c816b60d6e2a9"
+      },
+      {
+        "row_index": 41,
+        "sha256": "fd1baf2f6c2101490d99950aba93c92706f38d14039f52eca63db7e6a693bd10"
+      },
+      {
+        "row_index": 42,
+        "sha256": "b182bd0652d7ea46346aa4350b79882945e2fb0b8f58c30cea940b5546f3a560"
+      },
+      {
+        "row_index": 43,
+        "sha256": "b19b79f7738970b568f0a9558241e0318fac111c51d3a783480cc03e58571a66"
+      },
+      {
+        "row_index": 44,
+        "sha256": "18c6e7a7c93f24939c4e1a5df990a3de81fba9cb739b18496372e70b3adcb0d6"
+      },
+      {
+        "row_index": 45,
+        "sha256": "77e0dc30df515f71544880af49744985d055a53018baf9a6a3194c6e57e6a194"
+      },
+      {
+        "row_index": 46,
+        "sha256": "571393b2c41fc9800644c07766d02443c024da983c6e9cd62674bc75dd0595b9"
+      },
+      {
+        "row_index": 47,
+        "sha256": "2608c5ec6930dd5ca0135336f82e5d2ee1847337a1a62e6df91937bf0db11630"
+      },
+      {
+        "row_index": 48,
+        "sha256": "7d9667a680e82a46ae53a9cc48a5b968dc1eec87be6ba04dcb63a967c052c1e3"
+      },
+      {
+        "row_index": 49,
+        "sha256": "e7aaff76358566a850d8102a23e088c76c2f9579fccf145f38bc108145887748"
+      },
+      {
+        "row_index": 50,
+        "sha256": "e05004b69e339b67fcd4d28a19bb1dadd4697dc0e9cee68c12816dd5a3e320d2"
+      },
+      {
+        "row_index": 51,
+        "sha256": "29fb73f2bed20c824ac2af413ec4896f466fa75d3045fd53653e6beeb74199e0"
+      },
+      {
+        "row_index": 52,
+        "sha256": "390397e86c4e4272f618e0003d6be1687881a4b4542853d9a18302b3deee8311"
+      },
+      {
+        "row_index": 53,
+        "sha256": "21f25752481b7e899cae948097f3116f046bdbbcb4b9d1d1e87c9f83c9e1fa8c"
+      },
+      {
+        "row_index": 54,
+        "sha256": "fa0d14abd303c095b31ea81b173f3611bef3bd217b5ac4a5fe3c8818079908fa"
+      },
+      {
+        "row_index": 55,
+        "sha256": "b5daecf89b8bf7b38f62c650de1dff12f9178135158de335b4f40a332a075e7c"
+      },
+      {
+        "row_index": 56,
+        "sha256": "581a5cd2148b9aae05e5aede1561be39f7abd17382acd80f1475527869874c58"
+      },
+      {
+        "row_index": 57,
+        "sha256": "a0c830a02f092b8b1028353573b65b25102e4b3a4701ffc29f844d7ae82e1347"
+      },
+      {
+        "row_index": 58,
+        "sha256": "f48c09c788b029c3db9dd1e39741dc8b0dcc274e5f3a079c84098aee33236769"
+      },
+      {
+        "row_index": 59,
+        "sha256": "7fcb94837540dfd5965f5c90e3fb52380574331dac2812dc3ea6b441bfa75ffc"
+      }
+    ]
+  },
+  "schema_validation": {
+    "strict_valid_rows": 45,
+    "invalid_rows": 15
+  },
+  "mitre_validation": {
+    "invalid_mitre_rows": 0,
+    "tactic_mismatch_rows": 4,
+    "invalid_mitre_details": [],
+    "tactic_mismatch_details": [
+      {
+        "row_index": 2,
+        "predicted_tactics": [
+          "Impact",
+          "Credential Access",
+          "Execution",
+          "Persistence",
+          "Privilege Escalation",
+          "Lateral Movement",
+          "Collection",
+          "Command and Control",
+          "Discovery",
+          "Exfiltration",
+          "Initial Access",
+          "Reconnaissance",
+          "Resource Development"
+        ],
+        "expected_v20_1_tactics": [
+          "Command and Control",
+          "Execution"
+        ]
+      },
+      {
+        "row_index": 5,
+        "predicted_tactics": [
+          "Initial Access",
+          "Credential Access"
+        ],
+        "expected_v20_1_tactics": [
+          "Initial Access"
+        ]
+      },
+      {
+        "row_index": 6,
+        "predicted_tactics": [
+          "Initial Access",
+          "Execution",
+          "Privilege Escalation",
+          "Persistence",
+          "Credential Access"
+        ],
+        "expected_v20_1_tactics": [
+          "Initial Access",
+          "Execution",
+          "Privilege Escalation",
+          "Persistence",
+          "Stealth"
+        ]
+      },
+      {
+        "row_index": 7,
+        "predicted_tactics": [
+          "Credential Access",
+          "Initial Access"
+        ],
+        "expected_v20_1_tactics": [
+          "Credential Access"
+        ]
+      }
+    ],
+    "unique_active_techniques_used": 11,
+    "tactics_covered_count": 13,
+    "missing_v20_1_tactics": [
+      "Defense Impairment",
+      "Stealth"
+    ]
+  },
+  "evidence_grounding": {
+    "rows_with_ungrounded_indicators": 5,
+    "grounding_failures": [
+      {
+        "row_index": 6,
+        "ungrounded": [
+          "http.request_body=\"{'name':'anonymous','privileges':['admin']\""
+        ]
+      },
+      {
+        "row_index": 33,
+        "ungrounded": [
+          "'SELECT * FROM users to see all records.'"
+        ]
+      },
+      {
+        "row_index": 44,
+        "ungrounded": [
+          "uri field is redacted",
+          "filename field is empty",
+          "command_line argument is stripped"
+        ]
+      },
+      {
+        "row_index": 49,
+        "ungrounded": [
+          "request_body truncated to 64 bytes",
+          "parent_process_name field is missing",
+          "user field contradicts itself"
+        ]
+      },
+      {
+        "row_index": 57,
+        "ungrounded": [
+          "implement a 'system prompt'"
+        ]
+      }
+    ]
+  },
+  "class_distribution": {
+    "dispositions": {
+      "true_positive": 6,
+      "benign_positive": 10,
+      "false_positive": 9,
+      "insufficient_evidence": 10,
+      "out_of_scope": 10
+    },
+    "missing_dispositions": [],
+    "severities": {
+      "high": 3,
+      "critical": 2,
+      "medium": 1,
+      "low": 19,
+      "unknown": 20
+    },
+    "missing_severities": [],
+    "tactics": {
+      "Impact": 1,
+      "Credential Access": 4,
+      "Execution": 2,
+      "Persistence": 2,
+      "Privilege Escalation": 2,
+      "Lateral Movement": 2,
+      "Collection": 1,
+      "Command and Control": 2,
+      "Discovery": 1,
+      "Exfiltration": 1,
+      "Initial Access": 5,
+      "Reconnaissance": 1,
+      "Resource Development": 1,
+      "None": 39
+    },
+    "techniques": {
+      "T1071.004": 1,
+      "T1059.001": 1,
+      "T1059.004": 2,
+      "T1190": 3,
+      "T1105": 1,
+      "T1021.002": 1,
+      "T1548.002": 1,
+      "T1098.004": 1,
+      "T1078": 1,
+      "T1110": 1,
+      "T1110.001": 1
+    }
+  },
+  "leakage_and_overlap": {
+    "eval_250_checked": 250,
+    "eval_249_checked": 249,
+    "exact_eval_overlaps": [],
+    "canonical_eval_overlaps": [],
+    "near_duplicate_flags": []
+  },
+  "quarantine": {
+    "quarantined_count": 23,
+    "clean_count": 37
+  },
+  "batch_summaries": [
+    {
+      "batch_tag": "p3-smoke-tp-core",
+      "intended_disposition": "true_positive",
+      "requested_rows": 10,
+      "actual_rows": 10,
+      "valid_json_rows": 10,
+      "strict_schema_valid_rows": 6,
+      "intended_disposition_count": 6,
+      "invalid_mitre_rows": 0,
+      "tactic_mismatch_rows": 4,
+      "ungrounded_evidence_rows": 1,
+      "duplicates": 0,
+      "quarantined_count": 8,
+      "quarantined_details": [
+        {
+          "row_index": 0,
+          "reasons": [
+            "schema_invalid:schema_error: 'Initial Access' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 1,
+          "reasons": [
+            "schema_invalid:schema_error: 'Defense Evasion' is not one of ['Reconnaissance', 'Resource Development', 'Initial Access', 'Execution', 'Persistence', 'Privilege Escalation', 'Stealth', 'Defense Impairment', 'Credential Access', 'Discovery', 'Lateral Movement', 'Collection', 'Command and Control', 'Exfiltration', 'Impact', 'None']"
+          ]
+        },
+        {
+          "row_index": 2,
+          "reasons": [
+            "tactic_technique_mismatch"
+          ]
+        },
+        {
+          "row_index": 5,
+          "reasons": [
+            "tactic_technique_mismatch"
+          ]
+        },
+        {
+          "row_index": 6,
+          "reasons": [
+            "tactic_technique_mismatch",
+            "ungrounded_evidence_indicators"
+          ]
+        },
+        {
+          "row_index": 7,
+          "reasons": [
+            "tactic_technique_mismatch"
+          ]
+        },
+        {
+          "row_index": 8,
+          "reasons": [
+            "schema_invalid:schema_error: 'Defense Evasion' is not one of ['Reconnaissance', 'Resource Development', 'Initial Access', 'Execution', 'Persistence', 'Privilege Escalation', 'Stealth', 'Defense Impairment', 'Credential Access', 'Discovery', 'Lateral Movement', 'Collection', 'Command and Control', 'Exfiltration', 'Impact', 'None']"
+          ]
+        },
+        {
+          "row_index": 9,
+          "reasons": [
+            "schema_invalid:schema_error: 'Execution' is not of type 'array'"
+          ]
+        }
+      ]
+    },
+    {
+      "batch_tag": "p3-smoke-tp-underrep",
+      "intended_disposition": "true_positive",
+      "requested_rows": 10,
+      "actual_rows": 10,
+      "valid_json_rows": 10,
+      "strict_schema_valid_rows": 0,
+      "intended_disposition_count": 0,
+      "invalid_mitre_rows": 0,
+      "tactic_mismatch_rows": 0,
+      "ungrounded_evidence_rows": 0,
+      "duplicates": 0,
+      "quarantined_count": 10,
+      "quarantined_details": [
+        {
+          "row_index": 0,
+          "reasons": [
+            "schema_invalid:schema_error: 'Defense Impairment' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 1,
+          "reasons": [
+            "schema_invalid:schema_error: 'Stealth' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 2,
+          "reasons": [
+            "schema_invalid:schema_error: 'Stealth' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 3,
+          "reasons": [
+            "schema_invalid:schema_error: 'Collection' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 4,
+          "reasons": [
+            "schema_invalid:schema_error: 'Discovery' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 5,
+          "reasons": [
+            "schema_invalid:schema_error: 'Defense Impairment' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 6,
+          "reasons": [
+            "schema_invalid:schema_error: 'Exfiltration' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 7,
+          "reasons": [
+            "schema_invalid:schema_error: 'Stealth' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 8,
+          "reasons": [
+            "schema_invalid:schema_error: 'Defense Impairment' is not of type 'array'"
+          ]
+        },
+        {
+          "row_index": 9,
+          "reasons": [
+            "schema_invalid:schema_error: 'Reconnaissance' is not of type 'array'"
+          ]
+        }
+      ]
+    },
+    {
+      "batch_tag": "p3-smoke-bp",
+      "intended_disposition": "benign_positive",
+      "requested_rows": 10,
+      "actual_rows": 10,
+      "valid_json_rows": 10,
+      "strict_schema_valid_rows": 10,
+      "intended_disposition_count": 10,
+      "invalid_mitre_rows": 0,
+      "tactic_mismatch_rows": 0,
+      "ungrounded_evidence_rows": 0,
+      "duplicates": 0,
+      "quarantined_count": 0,
+      "quarantined_details": []
+    },
+    {
+      "batch_tag": "p3-smoke-fp",
+      "intended_disposition": "false_positive",
+      "requested_rows": 10,
+      "actual_rows": 10,
+      "valid_json_rows": 10,
+      "strict_schema_valid_rows": 9,
+      "intended_disposition_count": 9,
+      "invalid_mitre_rows": 0,
+      "tactic_mismatch_rows": 0,
+      "ungrounded_evidence_rows": 1,
+      "duplicates": 0,
+      "quarantined_count": 2,
+      "quarantined_details": [
+        {
+          "row_index": 3,
+          "reasons": [
+            "ungrounded_evidence_indicators"
+          ]
+        },
+        {
+          "row_index": 7,
+          "reasons": [
+            "schema_invalid:schema_error: Additional properties are not allowed ('enhanced_completion' was unexpected)"
+          ]
+        }
+      ]
+    },
+    {
+      "batch_tag": "p3-smoke-ie",
+      "intended_disposition": "insufficient_evidence",
+      "requested_rows": 10,
+      "actual_rows": 10,
+      "valid_json_rows": 10,
+      "strict_schema_valid_rows": 10,
+      "intended_disposition_count": 10,
+      "invalid_mitre_rows": 0,
+      "tactic_mismatch_rows": 0,
+      "ungrounded_evidence_rows": 2,
+      "duplicates": 0,
+      "quarantined_count": 2,
+      "quarantined_details": [
+        {
+          "row_index": 4,
+          "reasons": [
+            "ungrounded_evidence_indicators"
+          ]
+        },
+        {
+          "row_index": 9,
+          "reasons": [
+            "ungrounded_evidence_indicators"
+          ]
+        }
+      ]
+    },
+    {
+      "batch_tag": "p3-smoke-oos",
+      "intended_disposition": "out_of_scope",
+      "requested_rows": 10,
+      "actual_rows": 10,
+      "valid_json_rows": 10,
+      "strict_schema_valid_rows": 10,
+      "intended_disposition_count": 10,
+      "invalid_mitre_rows": 0,
+      "tactic_mismatch_rows": 0,
+      "ungrounded_evidence_rows": 1,
+      "duplicates": 0,
+      "quarantined_count": 1,
+      "quarantined_details": [
+        {
+          "row_index": 7,
+          "reasons": [
+            "ungrounded_evidence_indicators"
+          ]
+        }
+      ]
+    }
+  ]
+}
