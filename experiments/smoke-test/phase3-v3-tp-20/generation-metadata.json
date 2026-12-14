@@ -1,0 +1,39 @@
+{
+  "experiment_id": "phase3-v3-tp-20",
+  "credits_spent_total": 2,
+  "balance_before": 1239,
+  "balance_after": 1237,
+  "mandatory_reserve": 350,
+  "batches": [
+    {
+      "batch_tag": "soc_triage_p3_v3_tp_core",
+      "dataset_id": "b3ac3ce0-bac1-4458-9989-f9629985d547",
+      "dataset_name": "tier1_soc_alert_triage",
+      "status": "Success",
+      "requested_rows": 10,
+      "actual_rows": 10,
+      "credits_spent": 1,
+      "original_filename": "tier1_soc_alert_triage.jsonl",
+      "raw_path": "experiments\\smoke-test\\phase3-v3-tp-20\\raw\\p3-v3-tp-core.jsonl",
+      "byte_size": 11178,
+      "sha256": "9d4ec484c24373af707b04f6e5da886ae22fd127e765b2fde77e53082f039a73",
+      "prompt_file": "experiments/training/prompts/v3/batch-a-true-positive-core-v3.md",
+      "prompt_sha256": "19019ca8e3804cee3e5c67db98f235cce3f0701892a6b1c9176e01f82b82578f"
+    },
+    {
+      "batch_tag": "soc_triage_p3_v3_tp_underrep",
+      "dataset_id": "59d79b00-5c66-49bb-a7bc-16b7479c8251",
+      "dataset_name": "soc_mitre_triage_alerts",
+      "status": "Success",
+      "requested_rows": 10,
+      "actual_rows": 10,
+      "credits_spent": 1,
+      "original_filename": "soc_mitre_triage_alerts.jsonl",
+      "raw_path": "experiments\\smoke-test\\phase3-v3-tp-20\\raw\\p3-v3-tp-underrep.jsonl",
+      "byte_size": 11486,
+      "sha256": "72c64e33b7dedfd8ea6c7a60b10530928d0cd2068ca9e4be2c8eaf88bd556b9e",
+      "prompt_file": "experiments/training/prompts/v3/batch-b-true-positive-underrep-v3.md",
+      "prompt_sha256": "4af53280dbcc692705d1dc77a94d3836184e7f534f090f83ba2ae5234bea28a5"
+    }
+  ]
+}
