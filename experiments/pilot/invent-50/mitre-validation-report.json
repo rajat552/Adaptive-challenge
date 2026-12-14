@@ -1,0 +1,155 @@
+{
+  "invalid_mitre_rows": 0,
+  "tactic_mismatch_rows": 12,
+  "invalid_mitre_details": [],
+  "tactic_mismatch_details": [
+    {
+      "row_index": 0,
+      "predicted_tactics": [
+        "Credential Access",
+        "Initial Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Credential Access"
+      ]
+    },
+    {
+      "row_index": 2,
+      "predicted_tactics": [
+        "Persistence",
+        "Privilege Escalation"
+      ],
+      "expected_v20_1_tactics": [
+        "Privilege Escalation"
+      ]
+    },
+    {
+      "row_index": 10,
+      "predicted_tactics": [
+        "Persistence",
+        "Privilege Escalation"
+      ],
+      "expected_v20_1_tactics": [
+        "Persistence",
+        "Stealth",
+        "Privilege Escalation",
+        "Initial Access"
+      ]
+    },
+    {
+      "row_index": 11,
+      "predicted_tactics": [
+        "Credential Access",
+        "Initial Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Credential Access",
+        "Lateral Movement"
+      ]
+    },
+    {
+      "row_index": 15,
+      "predicted_tactics": [
+        "Initial Access",
+        "Collection"
+      ],
+      "expected_v20_1_tactics": [
+        "Initial Access"
+      ]
+    },
+    {
+      "row_index": 16,
+      "predicted_tactics": [
+        "Persistence",
+        "Execution"
+      ],
+      "expected_v20_1_tactics": [
+        "Execution",
+        "Persistence",
+        "Privilege Escalation"
+      ]
+    },
+    {
+      "row_index": 25,
+      "predicted_tactics": [
+        "Credential Access",
+        "Initial Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Credential Access",
+        "Stealth",
+        "Persistence",
+        "Privilege Escalation",
+        "Initial Access"
+      ]
+    },
+    {
+      "row_index": 29,
+      "predicted_tactics": [
+        "Persistence",
+        "Privilege Escalation"
+      ],
+      "expected_v20_1_tactics": [
+        "Persistence",
+        "Stealth",
+        "Privilege Escalation",
+        "Initial Access"
+      ]
+    },
+    {
+      "row_index": 30,
+      "predicted_tactics": [
+        "Credential Access",
+        "Initial Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Credential Access",
+        "Stealth",
+        "Persistence",
+        "Privilege Escalation",
+        "Initial Access"
+      ]
+    },
+    {
+      "row_index": 32,
+      "predicted_tactics": [
+        "Persistence",
+        "Privilege Escalation"
+      ],
+      "expected_v20_1_tactics": [
+        "Execution",
+        "Persistence",
+        "Privilege Escalation"
+      ]
+    },
+    {
+      "row_index": 43,
+      "predicted_tactics": [
+        "Credential Access",
+        "Initial Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Credential Access"
+      ]
+    },
+    {
+      "row_index": 48,
+      "predicted_tactics": [
+        "Persistence",
+        "Credential Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Persistence",
+        "Privilege Escalation"
+      ]
+    }
+  ],
+  "unique_active_techniques_used": 18,
+  "tactics_covered_count": 11,
+  "missing_v20_1_tactics": [
+    "Defense Impairment",
+    "Impact",
+    "Resource Development",
+    "Stealth"
+  ]
+}
