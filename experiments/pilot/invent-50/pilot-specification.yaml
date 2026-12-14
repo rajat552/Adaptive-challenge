@@ -1,0 +1,61 @@
+experiment_id: invent-50
+status: prepared_not_started
+dataset_name: soc-triage-lm-invent-pilot-50-v1
+idempotency_key: soc-triage-lm-invent-pilot-50-v1-20261212
+adaption_request:
+  rows: 50
+  training_type: instruction_dataset
+  translate: false
+  localize: false
+  domains: null  # Retrieve via GET /api/v1/datasets/invent/domains before setting; do not guess
+  subdomains: null
+  estimate_first: true
+expected_output_columns:
+  - enhanced_prompt
+  - enhanced_completion
+budget:
+  available_credits: 1250
+  expected_pilot_credits: 5
+  expected_post_pilot_balance: 1245
+  mandatory_reserve: 350
+  stop_if_estimate_differs: true
+target_distribution:
+  total_rows: 50
+  dispositions:
+    true_positive: 10
+    benign_positive: 10
+    false_positive: 10
+    insufficient_evidence: 10
+    out_of_scope: 10
+  log_sources:
+    - sigma
+    - zeek
+    - suricata
+    - waf
+    - linux
+    - windows
+    - wazuh
+taxonomy:
+  version: MITRE ATT&CK Enterprise v20.1
+  stix_path: data/taxonomy/enterprise-attack-20.1.json
+  verified_allowlist:
+    Reconnaissance: [T1595.001]
+    Resource Development: [T1583.001]
+    Initial Access: [T1566.001, T1190]
+    Execution: [T1059.001, T1059.003, T1059.004, T1053.005]
+    Persistence: [T1053.005, T1547.001]
+    Privilege Escalation: [T1053.005, T1547.001, T1548.002]
+    Stealth: [T1036.005, T1027]
+    Defense Impairment: [T1685, T1685.001, T1685.004, T1685.005, T1685.006, T1686.003]
+    Credential Access: [T1003.001, T1110, T1110.001]
+    Discovery: [T1082, T1087.001]
+    Lateral Movement: [T1021.001, T1021.002]
+    Collection: [T1560.001]
+    Command and Control: [T1071.001, T1071.004]
+    Exfiltration: [T1567.002]
+    Impact: [T1490, T1486, T1498.001]
+training_readiness:
+  target_model: google/gemma-3-4b-it
+  min_effective_sft_rows: 1000
+  pilot_sufficient_for_training: false
+  planned_main_dataset_rows: "2000-2350"
