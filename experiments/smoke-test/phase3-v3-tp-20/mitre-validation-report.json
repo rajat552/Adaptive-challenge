@@ -1,0 +1,50 @@
+{
+  "invalid_mitre_rows": 0,
+  "tactic_mismatch_rows": 3,
+  "invalid_mitre_details": [],
+  "tactic_mismatch_details": [
+    {
+      "row_index": 3,
+      "predicted_tactics": [
+        "Credential Access",
+        "Initial Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Credential Access",
+        "Stealth",
+        "Persistence",
+        "Privilege Escalation",
+        "Initial Access"
+      ]
+    },
+    {
+      "row_index": 8,
+      "predicted_tactics": [
+        "Execution",
+        "Command and Control"
+      ],
+      "expected_v20_1_tactics": [
+        "Execution",
+        "Stealth"
+      ]
+    },
+    {
+      "row_index": 12,
+      "predicted_tactics": [
+        "Stealth",
+        "Execution"
+      ],
+      "expected_v20_1_tactics": [
+        "Stealth"
+      ]
+    }
+  ],
+  "unique_active_techniques_used": 18,
+  "tactics_covered_count": 11,
+  "missing_v20_1_tactics": [
+    "Collection",
+    "Defense Impairment",
+    "Impact",
+    "Reconnaissance"
+  ]
+}
