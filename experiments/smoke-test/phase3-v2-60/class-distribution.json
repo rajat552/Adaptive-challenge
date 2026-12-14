@@ -1,0 +1,47 @@
+{
+  "dispositions": {
+    "true_positive": 6,
+    "benign_positive": 10,
+    "false_positive": 9,
+    "insufficient_evidence": 10,
+    "out_of_scope": 10
+  },
+  "missing_dispositions": [],
+  "severities": {
+    "high": 3,
+    "critical": 2,
+    "medium": 1,
+    "low": 19,
+    "unknown": 20
+  },
+  "missing_severities": [],
+  "tactics": {
+    "Impact": 1,
+    "Credential Access": 4,
+    "Execution": 2,
+    "Persistence": 2,
+    "Privilege Escalation": 2,
+    "Lateral Movement": 2,
+    "Collection": 1,
+    "Command and Control": 2,
+    "Discovery": 1,
+    "Exfiltration": 1,
+    "Initial Access": 5,
+    "Reconnaissance": 1,
+    "Resource Development": 1,
+    "None": 39
+  },
+  "techniques": {
+    "T1071.004": 1,
+    "T1059.001": 1,
+    "T1059.004": 2,
+    "T1190": 3,
+    "T1105": 1,
+    "T1021.002": 1,
+    "T1548.002": 1,
+    "T1098.004": 1,
+    "T1078": 1,
+    "T1110": 1,
+    "T1110.001": 1
+  }
+}
