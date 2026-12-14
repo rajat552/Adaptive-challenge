@@ -1,0 +1,72 @@
+{
+  "invalid_mitre_rows": 0,
+  "tactic_mismatch_rows": 4,
+  "invalid_mitre_details": [],
+  "tactic_mismatch_details": [
+    {
+      "row_index": 2,
+      "predicted_tactics": [
+        "Impact",
+        "Credential Access",
+        "Execution",
+        "Persistence",
+        "Privilege Escalation",
+        "Lateral Movement",
+        "Collection",
+        "Command and Control",
+        "Discovery",
+        "Exfiltration",
+        "Initial Access",
+        "Reconnaissance",
+        "Resource Development"
+      ],
+      "expected_v20_1_tactics": [
+        "Command and Control",
+        "Execution"
+      ]
+    },
+    {
+      "row_index": 5,
+      "predicted_tactics": [
+        "Initial Access",
+        "Credential Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Initial Access"
+      ]
+    },
+    {
+      "row_index": 6,
+      "predicted_tactics": [
+        "Initial Access",
+        "Execution",
+        "Privilege Escalation",
+        "Persistence",
+        "Credential Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Initial Access",
+        "Execution",
+        "Privilege Escalation",
+        "Persistence",
+        "Stealth"
+      ]
+    },
+    {
+      "row_index": 7,
+      "predicted_tactics": [
+        "Credential Access",
+        "Initial Access"
+      ],
+      "expected_v20_1_tactics": [
+        "Credential Access"
+      ]
+    }
+  ],
+  "unique_active_techniques_used": 11,
+  "tactics_covered_count": 13,
+  "missing_v20_1_tactics": [
+    "Defense Impairment",
+    "Stealth"
+  ]
+}
