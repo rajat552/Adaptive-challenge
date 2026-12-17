@@ -1,0 +1,71 @@
+{
+  "corpus_file": "experiments\\training\\soc-triage-lm-sft-train-v1.jsonl",
+  "sha256": "5bde0d28bfd266345bbd9e2e4f3cc3cdd90d3e72060128da4137d2acea5b579b",
+  "size_bytes": 1784966,
+  "total_rows": 1795,
+  "revalidation_quarantined": 0,
+  "quarantine_reconciliation_488": {
+    "accepted_main": 1712,
+    "quarantined_main": 488,
+    "unexplained": 0,
+    "flag_counts": {
+      "tactic_technique_mismatch": 209,
+      "schema_invalid": 170,
+      "true_positive_missing_mitre_technique_ids": 10,
+      "ungrounded_evidence_indicators": 72,
+      "wrong_batch_disposition": 101,
+      "canonical_duplicate_of_row_55": 3,
+      "cross_batch_duplicate_of": 4,
+      "canonical_duplicate_of_row_451": 1,
+      "insufficient_evidence_must_have_empty_ids_and_None_tactic": 49,
+      "insufficient_evidence_must_have_unknown_severity": 49,
+      "canonical_duplicate_of_row_1": 5
+    },
+    "exact_combinations": {
+      "tactic_technique_mismatch": 188,
+      "schema_invalid": 118,
+      "true_positive_missing_mitre_technique_ids": 10,
+      "ungrounded_evidence_indicators": 58,
+      "tactic_technique_mismatch + ungrounded_evidence_indicators": 9,
+      "schema_invalid + wrong_batch_disposition": 47,
+      "canonical_duplicate_of_row_55 + cross_batch_duplicate_of": 3,
+      "canonical_duplicate_of_row_451 + cross_batch_duplicate_of + tactic_technique_mismatch": 1,
+      "insufficient_evidence_must_have_empty_ids_and_None_tactic + insufficient_evidence_must_have_unknown_severity + wrong_batch_disposition": 35,
+      "canonical_duplicate_of_row_1 + schema_invalid + wrong_batch_disposition": 5,
+      "insufficient_evidence_must_have_empty_ids_and_None_tactic + insufficient_evidence_must_have_unknown_severity + tactic_technique_mismatch + wrong_batch_disposition": 9,
+      "insufficient_evidence_must_have_empty_ids_and_None_tactic + insufficient_evidence_must_have_unknown_severity + tactic_technique_mismatch + ungrounded_evidence_indicators + wrong_batch_disposition": 2,
+      "insufficient_evidence_must_have_empty_ids_and_None_tactic + insufficient_evidence_must_have_unknown_severity + ungrounded_evidence_indicators + wrong_batch_disposition": 3
+    }
+  },
+  "dispositions": {
+    "true_positive": 807,
+    "benign_positive": 299,
+    "false_positive": 340,
+    "insufficient_evidence": 196,
+    "out_of_scope": 153
+  },
+  "severities": {
+    "medium": 155,
+    "high": 340,
+    "low": 674,
+    "critical": 277,
+    "unknown": 349
+  },
+  "tactics": {
+    "Credential Access": 135,
+    "Initial Access": 174,
+    "Command and Control": 233,
+    "Execution": 127,
+    "Persistence": 106,
+    "Privilege Escalation": 119,
+    "Exfiltration": 44,
+    "Stealth": 24,
+    "Reconnaissance": 30,
+    "Lateral Movement": 84,
+    "Impact": 19,
+    "Discovery": 29,
+    "Resource Development": 4,
+    "Collection": 3,
+    "None": 988
+  }
+}
