@@ -36,3 +36,12 @@ adapters/
 *.bin
 *.pt
 *.tgz
+
+# Large model artifacts, checkpoints, and raw/intermediate training JSONLs
+artifacts/
+release/SOC-Triage-LM/*.safetensors
+release/SOC-Triage-LM/tokenizer.json
+experiments/training/batches/
+experiments/training/accepted-main-dataset.jsonl
+experiments/training/quarantined-main-rows.jsonl
+experiments/training/soc-triage-lm-sft-train-v1.jsonl
