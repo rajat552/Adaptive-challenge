@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-14",
+  "decision": "MAIN_DATASET_COST_VERIFIED_AUTOSCIENTIST_COST_STILL_UNVERIFIED",
+  "generation_status": "NOT_STARTED",
+  "account": {
+    "plan": "Free",
+    "last_verified_balance_credits": 1237,
+    "balance_note": "Verified on /app/plans after V3 re-test on 2026-12-14; browser session later expired (401 -> /app/auth) during final re-check.",
+    "mandatory_reserve_credits": 350,
+    "expected_balance_after_main_dataset": 1017,
+    "theoretical_training_headroom_above_reserve": 667
+  },
+  "autoscientist_readiness": {
+    "model_id": "google/gemma-3-4b-it",
+    "min_effective_rows": 1000,
+    "config": {
+      "training_method": "sft",
+      "lora": true,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "same_domain_augmentation_rows": 0,
+      "other_domain_augmentation_rows": 0,
+      "translate": false,
+      "localize": false
+    },
+    "ui_note": "Tiny AutoScientist dropdown lists google/gemma-3-4b-pt; use Edit launch JSON or SDK client.autoscientist.create(model='google/gemma-3-4b-it').",
+    "training_cost_status": "UNVERIFIED (no estimate=True in SDK; UI shows final itemized order price only after clicking Continue on /finetune/confirm)"
+  },
+  "batches": [
+    {
+      "order": 1,
+      "batch_id": "phase3-tp-core-v1",
+      "dataset_name": "soc-triage-lm-p3-tp-core-v1",
+      "prompt_version": "v3.1",
+      "prompt_file": "experiments/training/prompts/v3.1/batch-a-true-positive-core-v3.1.md",
+      "prompt_sha256": "afcfba94f15bcf6b6b04c18b3c7563dfda5c3e2f4f9dee5d86a03d48f6c6e9e2",
+      "requested_rows": 800,
+      "estimated_credits": 80,
+      "observed_pilot_yield": 0.60,
+      "projected_clean_rows": 480
+    },
+    {
+      "order": 2,
+      "batch_id": "phase3-tp-underrep-v1",
+      "dataset_name": "soc-triage-lm-p3-tp-underrep-v1",
+      "prompt_version": "v3.1",
+      "prompt_file": "experiments/training/prompts/v3.1/batch-b-true-positive-underrep-v3.1.md",
+      "prompt_sha256": "cf8b263671c7749baec17be2f04b497a9888777ce15d067278cd7fb26432f238",
+      "requested_rows": 400,
+      "estimated_credits": 40,
+      "observed_pilot_yield": 0.90,
+      "projected_clean_rows": 360
+    },
+    {
+      "order": 3,
+      "batch_id": "phase3-bp-v1",
+      "dataset_name": "soc-triage-lm-p3-bp-v1",
+      "prompt_version": "v2",
+      "prompt_file": "experiments/training/prompts/batch-c-benign-positive.md",
+      "prompt_sha256": "8ef7d95d9ab6998377970bca0ab5aadd49637e2eae92a71f95edac366ec6d5e2",
+      "requested_rows": 300,
+      "estimated_credits": 30,
+      "observed_pilot_yield": 1.00,
+      "projected_clean_rows": 300
+    },
+    {
+      "order": 4,
+      "batch_id": "phase3-fp-v1",
+      "dataset_name": "soc-triage-lm-p3-fp-v1",
+      "prompt_version": "v2",
+      "prompt_file": "experiments/training/prompts/batch-d-false-positive.md",
+      "prompt_sha256": "824fd96e079251f9a26fffd1ba08901f7ca53cd7bb76278a2e31f0851b13fef3",
+      "requested_rows": 350,
+      "estimated_credits": 35,
+      "observed_pilot_yield": 0.80,
+      "projected_clean_rows": 280
+    },
+    {
+      "order": 5,
+      "batch_id": "phase3-ie-v1",
+      "dataset_name": "soc-triage-lm-p3-ie-v1",
+      "prompt_version": "v2",
+      "prompt_file": "experiments/training/prompts/batch-e-insufficient-evidence.md",
+      "prompt_sha256": "bc6b23922b91053377fce01656a3263247c9bd5310a11aae2948064381f30f30",
+      "requested_rows": 200,
+      "estimated_credits": 20,
+      "observed_pilot_yield": 0.80,
+      "projected_clean_rows": 160
+    },
+    {
+      "order": 6,
+      "batch_id": "phase3-oos-v1",
+      "dataset_name": "soc-triage-lm-p3-oos-v1",
+      "prompt_version": "v2",
+      "prompt_file": "experiments/training/prompts/batch-f-out-of-scope.md",
+      "prompt_sha256": "4b05d1853daa54f7dd6194c02e6f963f8b47b4534d7354f7d3d09d1ede05a089",
+      "requested_rows": 150,
+      "estimated_credits": 15,
+      "observed_pilot_yield": 0.90,
+      "projected_clean_rows": 135
+    }
+  ],
+  "totals": {
+    "requested_rows": 2200,
+    "estimated_credits": 220,
+    "projected_clean_rows_low_sample_estimate": 1715.0,
+    "projected_clean_yield_rate": 0.7795
+  }
+}
