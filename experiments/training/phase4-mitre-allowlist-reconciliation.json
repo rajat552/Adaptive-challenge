@@ -1,0 +1,171 @@
+{
+  "taxonomy_version": "MITRE ATT&CK Enterprise v20.1",
+  "total_unique_techniques_in_corpus": 50,
+  "in_v2_38_allowlist_count": 32,
+  "additional_active_v20_1_ids_count": 18,
+  "additional_active_v20_1_ids": {
+    "T1003": {
+      "valid": true,
+      "name": "OS Credential Dumping",
+      "tactics": [
+        "Credential Access"
+      ],
+      "count": 2
+    },
+    "T1021.003": {
+      "valid": true,
+      "name": "Distributed Component Object Model",
+      "tactics": [
+        "Lateral Movement"
+      ],
+      "count": 3
+    },
+    "T1041": {
+      "valid": true,
+      "name": "Exfiltration Over C2 Channel",
+      "tactics": [
+        "Exfiltration"
+      ],
+      "count": 11
+    },
+    "T1046": {
+      "valid": true,
+      "name": "Network Service Discovery",
+      "tactics": [
+        "Discovery"
+      ],
+      "count": 1
+    },
+    "T1048": {
+      "valid": true,
+      "name": "Exfiltration Over Alternative Protocol",
+      "tactics": [
+        "Exfiltration"
+      ],
+      "count": 1
+    },
+    "T1048.003": {
+      "valid": true,
+      "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+      "tactics": [
+        "Exfiltration"
+      ],
+      "count": 6
+    },
+    "T1052.001": {
+      "valid": true,
+      "name": "Exfiltration over USB",
+      "tactics": [
+        "Exfiltration"
+      ],
+      "count": 1
+    },
+    "T1059": {
+      "valid": true,
+      "name": "Command and Scripting Interpreter",
+      "tactics": [
+        "Execution"
+      ],
+      "count": 2
+    },
+    "T1068": {
+      "valid": true,
+      "name": "Exploitation for Privilege Escalation",
+      "tactics": [
+        "Privilege Escalation"
+      ],
+      "count": 3
+    },
+    "T1071": {
+      "valid": true,
+      "name": "Application Layer Protocol",
+      "tactics": [
+        "Command and Control"
+      ],
+      "count": 3
+    },
+    "T1095": {
+      "valid": true,
+      "name": "Non-Application Layer Protocol",
+      "tactics": [
+        "Command and Control"
+      ],
+      "count": 1
+    },
+    "T1485": {
+      "valid": true,
+      "name": "Data Destruction",
+      "tactics": [
+        "Impact"
+      ],
+      "count": 2
+    },
+    "T1547.006": {
+      "valid": true,
+      "name": "Kernel Modules and Extensions",
+      "tactics": [
+        "Persistence",
+        "Privilege Escalation"
+      ],
+      "count": 4
+    },
+    "T1548.003": {
+      "valid": true,
+      "name": "Sudo and Sudo Caching",
+      "tactics": [
+        "Privilege Escalation"
+      ],
+      "count": 1
+    },
+    "T1569.002": {
+      "valid": true,
+      "name": "Service Execution",
+      "tactics": [
+        "Execution"
+      ],
+      "count": 2
+    },
+    "T1573": {
+      "valid": true,
+      "name": "Encrypted Channel",
+      "tactics": [
+        "Command and Control"
+      ],
+      "count": 2
+    },
+    "T1573.001": {
+      "valid": true,
+      "name": "Symmetric Cryptography",
+      "tactics": [
+        "Command and Control"
+      ],
+      "count": 1
+    },
+    "T1595": {
+      "valid": true,
+      "name": "Active Scanning",
+      "tactics": [
+        "Reconnaissance"
+      ],
+      "count": 1
+    }
+  },
+  "tactics_covered": {
+    "Credential Access": 135,
+    "Initial Access": 174,
+    "Command and Control": 233,
+    "Execution": 127,
+    "Persistence": 106,
+    "Privilege Escalation": 119,
+    "Exfiltration": 44,
+    "Stealth": 24,
+    "Reconnaissance": 30,
+    "Lateral Movement": 84,
+    "Impact": 19,
+    "Discovery": 29,
+    "Resource Development": 4,
+    "Collection": 3,
+    "None": 988
+  },
+  "missing_tactic": "Defense Impairment"
+}
