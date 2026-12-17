@@ -5,7 +5,7 @@
 
 ### Verified Adaption Account & Budget Guardrail
 - **Plan:** Free (no payment method added)
-**Available Credits (Dec 14):** **1,237** (Free plan; `5` credits `invent-50` + `6` credits `phase3-v2-60` + `2` credits `phase3-v3-tp-20`; `887` above the `350`-credit reserve)
+**Available Credits (Dec 15):** **1,017** (Free plan; `5` `invent-50` + `6` `phase3-v2-60` + `2` `phase3-v3-tp-20` + `220` Phase 3 main; `667` above the `350`-credit reserve)
 - **Mandatory Reserve:** **≥ 350 credits** (maximum planned spend without explicit user approval: **900 credits**)
 
 ---
