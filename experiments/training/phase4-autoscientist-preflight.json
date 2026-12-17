@@ -1,0 +1,19 @@
+{
+  "status": "READY_FOR_TRAINING_APPROVAL",
+  "target_model": "google/gemma-3-4b-it",
+  "training_method": "sft",
+  "training_type": "lora",
+  "augmentation_rows": 0,
+  "dataset_id": "967b635d-ca99-449b-8d25-226f72aa1b68",
+  "actual_row_count": 1795,
+  "adaptive_data_finalize_credits_spent": 18,
+  "available_credits_after_finalization": 999,
+  "itemized_order_summary": {
+    "domain_expansion_credits": 0,
+    "diversity_expansion_credits": 0,
+    "autoscientist_training_credits": 0,
+    "hardware": "1x NVIDIA H100 80GB (Training) + 1x NVIDIA H100 80GB (Eval)",
+    "voucher": "AdaptYourWorld (Activated)",
+    "total_estimated_order_credits": 0
+  }
+}
